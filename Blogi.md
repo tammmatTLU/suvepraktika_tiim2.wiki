@@ -24,26 +24,71 @@ Juhi rolli langesin puht-juhuslikult mina. Õppejõud võttis iga meeskonna esim
 Esimene kohtumine kliendiga (Meelis Karp) toimus 11.02 kell 14:00. Tiimi juht Mattias leidis kliendi kontaktandmed ning leppis aja kokku. Kohtumisel saime esialgsetele küsimustele vastused ning üldvaate kliendi soovidest. Kliendiga koos oli kohtumisel teine kooli süsteemi administraator. Tema tutvustas master pulti ning rääkis olemasolevast süsteemist nii palju kui sai.
 Esimesed kogemused kliendiga suhtlemisest olid positiivsed. Eelnevalt mõeldud küsimused olid detailsed ja pädevad. Klient ise ei rääkinud väga palju, kuid saime vajalikku esialgset infot projekti kohta ning meie ettekujutus projektist hakkas selginema. Järgmisel kohtumisel plaanime detailsemalt arutada funktsionaalsust ja tehnilisi piiranguid. Loodame saada täpsemad vastused küsimustele, mis aitavad meil edasist arendust planeerida.
 
-# Esimene nädal 03.02.25-07.02.25
+# Esimene nädal 03.02.25-09.02.25 - Mattias
 Toimus suvepraktikat tutvustav loeng, tiimi moodustamine, teema valimine. Toimusid ka esimesed sissejuhatavad loengud Interaktsioonidisain ning Sissejuhatus Infosüsteemidesse kursustel. Järgmiseks nädalaks midagi ette teha ei jäänud seega plaan oligi oodata järgmist nädalat.
-
-### Sissejuhatus infosüsteemidesse
-Toimus sissejuhatav loeng:
-"Projekti teema valik, registreerimine. PROJEKT: ETTEVÕTTE ÄRIMUDEL JA EESMÄRGISTAMINE.
-Äripoole kirjeldus: millist  lisaväärtust projekt loob kliendile, mis on tema eesmärk? Organisatsiooni/firma/asutuse/ettevõtte üldkirjeldus, eesmärgid, sihtmärgid ja arhitektuur. Põhiprotsesside, -objektide, sündmuste ja tegutsejate loetelu, infovajadused loetelu"
 
 ### Interaktsioonidisain
 Toimus sissejuhatav loeng - mis on interaktsioonidisain, mis on disain, disain kui idee elluviimine.
 
-# Teine nädal 10.02.25-14.02.25
+### Sissejuhatus infosüsteemidesse
+Toimus sissejuhatav loeng.
+
+"Projekti teema valik, registreerimine. PROJEKT: ETTEVÕTTE ÄRIMUDEL JA EESMÄRGISTAMINE.
+Äripoole kirjeldus: millist  lisaväärtust projekt loob kliendile, mis on tema eesmärk? Organisatsiooni/firma/asutuse/ettevõtte üldkirjeldus, eesmärgid, sihtmärgid ja arhitektuur. Põhiprotsesside, -objektide, sündmuste ja tegutsejate loetelu, infovajadused loetelu"
+
+
+# Teine nädal 10.02.25-16.02.25 - Mattias
+
 ### Interaktsioonidisain
 Toimus esimene praktikum Interaktsioonidisainis. Alustasime konkurentsianalüüsiga kohapeal, jaotades ära sarnased tooted meeskonnaliikmete vahel. Igaüks sai ühe tarkvaraga tutvuda ning paika pandud võrdlustegurite alusel võrrelda. Kokku sai iga toote oluliseimate omaduste sõnaline kirjeldus ning üks kokkuvõttev konkurentsianalüüsi tabel. Sellest lähtudes hakkas moodustuma algeline kontseptsioon meie projekti lõpptootest.
 
 ### Infosüsteemid
 Alustasime organisatsiooni ülevaate koostamist. Ei saa päris täpselt aru mis loom see on või kuidas seda tegema peaks, kuid lähtusime näite materjalist ning saime mingi asja valmis.
+
 “Projekti teema vajadusel laiendamine tegelikule või kujutletavale organisatsioonile. Organisatsiooni sõnaline üldvaade, kirjelda. Ärianalüüsi koostamise alus: alusta dokumendiga. Intervjuu kliendiga, infovajaduste täpsustamine. KONTEKSTISKEEM (diagramm). Iseseisvalt: organisatsiooni üldvaade.”
+
 ### Lisaks
 Saime kliendiga kokku ning arutasime projekti olemuse üle. Saime meeskonnana parema ülevaate sellest, mida meilt tegelikult oodatakse. Saime tänu kohtumisele ka tagantjärgi parandada infosüsteemide aines tehtud organisatsiooni ülevaadet, kus oli kirjeldatud infovajadused ja muud detailid projekti kohta, mida meil varem teada ei olnud. Kliendiga kohtumisest täpsemalt loe kolmandast postitusest.
+
+# Kolmas nädal 17.02.25-23.02.25 - Mattias
+
+### Interaktsioonidisain
+Toimus loeng persoonade ja stsenaariumipõhise disaini teemal. Tutvusime tuleva nädala praktikumi tegevustega teoreetilise külje poolt ning saime aimu, mida ülejärgmisel nädalal ehk järgmisel kohtumisel tegema hakkame (järgmisel nädalal kohtumine ei toimu, kuna on Vabariigi aastapäev.) Järgmisel kohtumisel saame hakata koostama persoonasid ning stsenaariume ja valmistuda stsenaariumipõhise disainisessiooni läbiviimiseks.
+
+### Infosüsteemid
+Toimus loeng protsesside kaardistamise teemal. Tutvusime flowchart’idega ning saime alustada oma protsessikaartide loomist. Esialgu tuli luua lausenditega kirjeldus juhendi järgi. Olles ainus, kes tol nädalal loengusse jõudis, tegin oma kirjelduse kohapeal ära. Teised tutvusid loengu materjalidega iseseisvalt kodus.
+
+“Loo kõigi põhiprotsesside kirjeldus koos rollidega, kes tegutsevad. Igale protsessile joonista protsessidiagramm/ tegevusdiagramm (-skeem, põhiprotsessi lõikes) ja lisa täpsustavad tekstikirjeldused.”
+
+# Neljas nädal 24.02.25-28.02.25 - Vaiko
+### Interaktsioonidisain
+Jäi Vabariigi aastapäeva puhul ära. Toimub järgmisel nädalal.
+
+### Infosüsteemid
+Infosüsteemides toimus loeng ärinõuete ja protsesside teemal. Valdav osa tunnist oli praktikum. Tunni jooksul tegime eelmise nädala tegemata tööd järgi. Meil olid algsed põhiprotsesside diagrammid tehtud vaid Mattiasel ja Vaikol. Kogu tunni jooksul tegid teised poisid oma põhiprotsesside diagramme ning kontekstiskeemi. Tunni jooksul said diagrammid ja skeemid valmis. Järgmiseks tunniks on planeeritud konsultatsioon õppejõuga - näitame oma tehtud tööd ning küsime täpsustavaid küsimusi oma projekti vaatenurgast.
+
+“Modelleeri süsteemi üldised nõuded. ÄRINÕUDED JA ÄRIPROTSESSID.
+Koosta iseseisva tööna äriprotsesside diagrammid - tegevusdiagrammid igale põhiprotsessile nii, et kaasatud oleksid ka alamprotsessid või eraldi alamprotsesside diagrammid. Diagramme täpsustavad tekstikirjeldused (lausendid) ja ärinõuded.
+Funktsionaalsus: kirjelda oma sõnadega, mida süsteem peab tegema ja kuidas käituma (vt ärinõuded). 
+Täienda projekti:
+- Infosüsteemi põhiprotsessid (loetelu) - mida süsteem võimaldab?
+- Infosüsteemi eesmärgid - kellele pakub ja mida?
+- Funktsionaalne vaade:
+Infosüsteemi põhifunktsioonid (tuletatud organisatsiooni protsessidest, mida süsteem vastavalt teeb (nt registreeringud))
+Olekudiagramm (seisundidiagramm, seda täpsustab sündmuste-tegevuste-olemimuutuste vastavustabel)”
+
+
+# Viies nädal 03.03.25-09.03.25 - Mattias
+
+### Interaktsioonidisain
+Praktikum kohapeal ei toimunud, kuna õppejõud haigestus. Võtsime seda kui mõnusat puhkust ja ei tegelenud praktikumi teemadega, mis tagantjärele ei olnud kõige parem lähenemine, sest 17.03 tähtajaga ülesanne oli väga mahukas. Nimelt oli vaja koostada igaühel üks persoona ja persoonale vastav stsenaarium ning nende stsenaariumide põhjal kõik koos viia läbi disanisessioon persoonadele vastavate isiksustega, et kohandada kontseptsiooni tõhusamaks ja sobivamaks kasutajate vajadustele.
+
+### Infosüsteemid
+Toimus loeng kasutusjuhtude, kasutuslugude ja funktsionaalse vaate teemal. Loengus olid kohal Vaiko, Mattias ja Armin. Selleks loenguks oli vaja ära teha protsessidiagrammid ja kuna ainus, kelle oma oli hästi tehtud oli Vaiko, siis veetsid Mattias ja Armin loengu tehes oma protsessidiagramme paremaks. Kert langes haiguse küüsi ja Martin puudus isiklikel põhjustel. Edasise plaani kohaselt pidid ka Kert ja Martin oma protsessidiagrammid korda tegema. Selles loengus saime senise töö õppejõule ette kanda ning temaga puuduste ja muudatuste osas konsulteerida. Saime lõpuks aru, mida organisatsiooni ülevaade endast kujutama peaks ning plaanisime selle ümber teha. Kontekstiskeemi kohta saime ka tagasisisdet ning tulevikus oli vaja ka see ümber teha.
+
+“Funktsionaalsusvaade.  Kasutusjuhtude määratlemine ja joonistamine. Kasutuslugude kirjeldamine USE CASE - LISA OMA PROJEKTILE.
+Vaata üle  protsesside kirjeldus: äriprotsessid, üldised ärinõuded. Rollid ja tegevused. Olekud. Lisa kasutusjuhud”
+protsessikaartide tähtaeg. Mattias ja Armin tegid loengu ajal oma protsessikaardid korda. Saime esmast tagasisidet neile protsessikaartidele, mis tehtud olid.
 
 
 

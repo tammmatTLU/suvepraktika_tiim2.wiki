@@ -90,5 +90,29 @@ Toimus loeng kasutusjuhtude, kasutuslugude ja funktsionaalse vaate teemal. Loeng
 Vaata üle  protsesside kirjeldus: äriprotsessid, üldised ärinõuded. Rollid ja tegevused. Olekud. Lisa kasutusjuhud”
 protsessikaartide tähtaeg. Mattias ja Armin tegid loengu ajal oma protsessikaardid korda. Saime esmast tagasisidet neile protsessikaartidele, mis tehtud olid.
 
+# Kuues nädal 10.03.25-16.03.25 - Mattias
+
+### Interaktsioonidisain
+Toimus loeng - informatsiooni arhitektuur, sisukaardid, voodiagrammid, kasutajalood. 17.03 tähtajaga ülesanne persoonade, stsenaariumi ja intervjuuga tuleb kõik see nädal ära teha. 10.-ks oli meil valmis 3 persoonat 5-st (ja kaks stsenaariumit), mille kohta saime peale loengut õppejõult tagasisidet küsida. Tänu sellele sai ülesanne palju selgemaks. Lisaks saime teada, et õppe-eesmärgil võime intevjuu viia läbi tiimisiseselt, kus igaüks mängib ühte persoonat, mida ta ise ei teinud. Neljapäevaks oli seis juba parem - 5 persoonat ja 5 stsenaariumit olid valmis ja kohandatud vastavalt esmaspäevasele tagasisidele. Intervjuu viisime läbi reede õhtul Discordi vahendusel ja tiimisiseselt nagu varem kirjeldatud sai.
+
+### Infosüsteemid
+Loenguks parandasime ära organisatsiooni ülevaate vastavalt eelnevas loengus saadud tagasisidele. Loengus tegime ära funktsionaalse vaate, infosüsteemide eesmärkide kirjelduse ning alustasime kasutusjuhtude diagrammide ja kirjeldustega, mille Armin kodus ära lõpetas. Samuti näitasime loengu lõpus oma parandused ette ning saime nendega ühele poole. Loengus tegime ära ka ajalise vaate. Järgmiseks nädalaks jäigi kasutusjuhtude diagrammide lõpetamine. 
+
+“Loengu teemad: Loengus vaatleme infosüsteemi loomise strateegia lähtealuseid, etappe ja eesmärke. Mida hõlmab endas infosüsteemi strateegia, komponendid ja seosed infojuhtimise strateegiaga. Infosüsteemi efektiivsus organistasiooni keskkonnas. Informatsiooni tundlikkus ja organisatsiooni infokäitumine. Organisatsiooni sisesed ja välised mõjufaktorid infosüsteemile.
+Rollid ja pädevused infosüsteemi strateegilisel planeerimisel.”
+
+# Seitsmes nädal 17.03.25-23.03.25 - Mattias
+
+### Interaktsioonidisain
+Praktikum kasutajalugude teemal. Saime tagasisidet seni tehtu kohta, vaatasime üle tagasiside varasemate ülesannete kohta ning vaidlustasime ebatäpseid ja vääraid kommentaare ning tagasiside pädeva osa põhjal tegime parandusi. Saime persoonade ülesande eest 12/20-st ja ei olnud sellega rahul. Üleüldiselt väga raske aru saada täpselt mille eest selles aines neid punkte antakse. Tundub nagu väga erinev iga projekti osas ja tunneme puudust kindlast konkreetsest hindamisest, kus oleks ära kirjeldatud täpselt kui palju punkte mingi osa sellest suurest ülesandest annab. Alternatiivselt (ja eelistatult) võiks olla selle aine hindamine arvestatud/mittearvestatud kujul. Lisaks varasemate ülesannete parandamisele alustasime kasutajalugude kaardistamisega lausendite kujul. Järgmiseks praktikumiks on vaja teha kasutajalugude diagrammid.
+
+### Infosüsteemid
+Kohapeal sai iga meeskond kogu oma tehtud töö kohta tagasisidet. Meie saime positiivset tagasisidet ja midagi uuesti parandama ei pidanud. Peale tagasiside saamist läksime koju. Uueks ülesandeks saime olekudiagrammid. 
+
+“Tehtud töö tulemuste esitlemine ja arutelu. PROJEKTIDE KONSULTATSIOONID. Valmistu tutvustama oma projekti ka suuliselt kogu tiimiga: Mis teil seal toimub, äriprotsesside olemus, kuidas protsess täpsemalt välja näeb, kes osalevad, millised on funktsionaalsed nõuded, ärinõuded jne.”
+
+# Kaheksas nädal (VAHENÄDAL) 24.03.25-30.03.25 - Mattias
+Vahenädal oli justkui nädalane puhkus, kus me ei teinud projektiga seoses mitte midagi. Inimesed olid tööl, tegid individuaalseid asju teiste ainete raames ning puhkasid. 
+
 
 

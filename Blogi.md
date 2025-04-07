@@ -114,5 +114,10 @@ Kohapeal sai iga meeskond kogu oma tehtud töö kohta tagasisidet. Meie saime po
 # Kaheksas nädal (VAHENÄDAL) 24.03.25-30.03.25 - Mattias
 Vahenädal oli justkui nädalane puhkus, kus me ei teinud projektiga seoses mitte midagi. Inimesed olid tööl, tegid individuaalseid asju teiste ainete raames ning puhkasid. 
 
+# Üheksas nädal 31.03.25-06.04.25 - Vaiko
+###Interaktsioonidisain
+Loeng LoFi vs HiFi kasutajaliidese prototüüpimine. LoFi kasutajaliidese prototüübid ja selle eesmärgid ning eripära/omadused, HiFi kasutajaliidese prototüübid, prototüüpide testimine, testülesannete koostamine ja andmete kogumine. Reedel tegime viiekesi ära kasutajalugude diagrammid. Kuna tunnis saime kasutajalood tehtud, siis läks wireframe-ide koostamine päris kiirelt. Skeemi tegime võimalikult detailse ning võib öelda, et tegu on sisuliselt väga puust-punaseks prototüübiga. Kogu tiim jäi tööga rahule ning jääme ootama tagasisidet.
 
+###Infosüsteemid
+Infosüsteemides oli jäetud vahenädalaks ülesanne kontakteeruda kliendiga ning tagasisidet küsida. Mattias kirjutas kliendile kolmapäeval ning jäime tagasisidet ootama. Tunni teemaks oli sissejuhatus andmemudeli koostamisse. Tunni praktikumis tegime loogilise andmemudeli vanas tuttavas Vertabelos. Tunni lõpuks saime oma mudeli valmis ning jääme ootama järgmist tundi, et täpsem mudel koostada.
 

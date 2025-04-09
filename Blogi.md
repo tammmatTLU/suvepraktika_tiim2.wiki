@@ -121,3 +121,16 @@ Loeng LoFi vs HiFi kasutajaliidese prototüüpimine. LoFi kasutajaliidese protot
 ### Infosüsteemid
 Infosüsteemides oli jäetud vahenädalaks ülesanne kontakteeruda kliendiga ning tagasisidet küsida. Mattias kirjutas kliendile kolmapäeval ning jäime tagasisidet ootama. Tunni teemaks oli sissejuhatus andmemudeli koostamisse. Tunni praktikumis tegime loogilise andmemudeli vanas tuttavas Vertabelos. Tunni lõpuks saime oma mudeli valmis ning jääme ootama järgmist tundi, et täpsem mudel koostada.
 
+# Kümnes nädal 07.04.25-13.04.25 - Vaiko
+### Interaktsioonidisain
+Tunnis rääkisime õppejõuga ning suutsime lõpuks selgeks teha milline meie toode on. Tunni alguses saime meeldetuletuse kuidas luua kasutajale testülesandeid. Tegime iga tiimiliikme kohta ühe testülesande. 
+Saime oma eelneva töö kohta tagasisidet - meie wireflow skeem oli hea ja detailne kuid siiski oli mõningaid aspekte mida peame omavahel arutama ja muutma. Meie kasutajalood ei olnud piisavalt “basic”. Peaaegu iga loo peame 3-4ks jagama (kasutajalood peavad olema nii, et IGAL vajutusel on oma kasutajalugu). Järgmiseks praktikumiks peame parandama oma kasutajalood, looma iga ülesande kohta prototüübi ja neid prototüüpe testima ning andmeid koguma. Tööd on palju.
+
+### Infosüsteemid
+Tunnis esitasime õppejõule oma senini tehtud tööd, me õnneks oleme infosüsteemide aine raames oma asjadega ree peal. Järgmiseks korraks peame looma ERD mudeli ning näitama ka IXD tundides tehtud tööd (oma esialgset prototüüpi, wireflow skeemi jne). Järgmine tund toimub Zoomi teel.
+
+### Muu
+Saime kliendilt senise töö kohta tagasiside. Leidsime, et oli omajagu möödarääkimist ning oleksime pidanud detailsemad olema oma projektikirjelduses. Sellised pisikesed detailid jäid kirjeldamata, nt kas on toggle nupp, skeemi lõpp-punkt jne. See tagasiside andis motivatsioonile paraja paugu, aga surume edasi ja proovime võimalikult hea toote valmis saada. Praegu koostame küsimusi ja täpsustame kohti mis jäid kliendile segaseks. 
+On ka detailsemaid asju, mille kohta meil pole veel tehnilist pädevust (kliendi soovitas luua hooki - funktsioon, server või API, kuhu väline programm saaks kirjutada tagasiside info). Me küsime kliendilt täpsustust, mida ta kujutab ette “hookina” selles kontekstis. 
+Kahe silma vahele jäi ka pultide lisamine ning fakt, et auditooriumites võib olla mitu pulti. Me keskendusime liiga palju valele kasutajale. Meie põhifookus peaks ikkagi olema administraator, mitte õppejõud - positiivne on see, et on nüüd väga detailne informatsioon sellest mida õppejõud teeb ja kuidas tema protsess välja näeb. Tööd on meil väga palju - igas projektiga seotud aines. Peame veel nädala jooksul kliendiga suhtlema ning oma mõtted selgeks rääkima.
+

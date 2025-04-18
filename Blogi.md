@@ -148,4 +148,5 @@ Kuna meie toote skoop muutus, siis on reaalne kasu. Toote fookus ei ole mitte ta
 Selle nädala infosüsteemide loeng toimus Zoomi teel. Tunnis pidid kõik rühmad oma projekte esitlema. Meie rühm ei esitlenud, kuna selleks hetkeks ei jõudnud oma seni tehtud tööd ümber teha. Õppejõud soovis meile edu ning tegime plaani, et esitame oma tööd järgmises tunnis.
 
 ### 18.04.25 Ümbertegemine
-18.04 hüppasime kõik oma kodudest Discordi kõnne ning hakkasime algusest peale pihta. Alustasime Infosüsteemidega. Kirjelduse ning põhiprotsessid pidime ümber tegema, sellega koos vajasid ka kõik diagrammid muutusi. Nüüdseks on meil vaid kolm põhiprotsessi. Sisuliselt sai kogu dokument ümber tehtud. 
+18.04 hüppasime kõik oma kodudest Discordi kõnne ning hakkasime algusest peale pihta. Alustasime Infosüsteemidega. Kirjelduse ning põhiprotsessid pidime ümber tegema, sellega koos vajasid ka kõik diagrammid muutusi. Nüüdseks on meil vaid kolm põhiprotsessi. Sisuliselt sai kogu dokument ümber tehtud.
+Järgmisena hakkasime tegelema IxD ülesannetega. Pidime muudatusi tegema oma wireframeides ning tegime kasutajalood ümber (rohkem "barebones", iga interaktsioon tähendab uut kasutajalugu), nüüd on neid lugusid 51. Alustasime ka Figmas prototüübiga. 

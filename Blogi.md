@@ -134,6 +134,18 @@ Saime kliendilt senise töö kohta tagasiside. Leidsime, et oli omajagu möödar
 On ka detailsemaid asju, mille kohta meil pole veel tehnilist pädevust (kliendi soovitas luua hooki - funktsioon, server või API, kuhu väline programm saaks kirjutada tagasiside info). Me küsime kliendilt täpsustust, mida ta kujutab ette “hookina” selles kontekstis. 
 Kahe silma vahele jäi ka pultide lisamine ning fakt, et auditooriumites võib olla mitu pulti. Me keskendusime liiga palju valele kasutajale. Meie põhifookus peaks ikkagi olema administraator, mitte õppejõud - positiivne on see, et on nüüd väga detailne informatsioon sellest mida õppejõud teeb ja kuidas tema protsess välja näeb. Tööd on meil väga palju - igas projektiga seotud aines. Peame veel nädala jooksul kliendiga suhtlema ning oma mõtted selgeks rääkima.
 
-# Üheteistkümnes nädal 14.04.25-20.04.25
+# Üheteistkümnes nädal 14.04.25-20.04.25 - Armin ja Vaiko
+### Interaktsioonidisain
+Interaktsioonidisainis toimus loeng detailsete prototüüpimise koostamise kohta. Teemadeks olid HiFi UI prototüübid, detailse prototüübi omadused, detailse prototüüpimise eesmärk, tüüpilised kasutajatega testimise käigus välja tulevad probleemid, prototüüpimise protsess. 
+Kui testimise käigus tuleb välja, et seda pole tarvis ja ei ole mõistlik. Siis tuleks tellijale teada anda, et toode pole kasulik. Arvamus peab olema põhjendatud ja testimine peab olema põhjalik. Peab osutama testimistulemustele ning vigadele mida muuta, et tootega edasi minna. 
+Õppejõu arvates ei ole meie toode kasulik, sest siiani sarnased olemas olevad tooted ei saa koolis kasutust, kuna keegi ei oska neid kasutada. 
+Kuna meie toote skoop muutus, siis on reaalne kasu. Toote fookus ei ole mitte tavakasutajatele, vaid administraatoritele, kes seda kõike haldama peavad.
+
 ### Kliendiga kohtumine
 15.04.25 kliendiga kohtumisel saime kontseptsioonid läbiräägitud ja ennast kliendiga samale lehele. Kohtumisest tegime helisalvestise, mille pikkus osutus lõpuks tunniseks, ehk nüüd on midagi mille peale toetuda, kui midagi on meelest läinud või arusaamatuks jäänud. Arutasime seni tehtud tööd ja kuidas jätkata nii, et pole edaspidiseid arusaamatusi. Saime parema ülevaate, kuidas peaks/võiks meie valmis projekt välja näha ja mida teha selleks, et saavutada parim tulemus. Kliendiga läbi arutades tekkis mõlemal osapoolel häid ideid mida saime kohapeal üksteistega lahatud ja parimad lahendused välja filtreeritud. Klient annab meile vabad käed otsustada, kuidas peaks jõudma tagasiside kõikidesse seadmetesse, kas ja kuidas tagasiside kuvatakse ekraanile kasutajale.
+
+### Infosüsteemid
+Selle nädala infosüsteemide loeng toimus Zoomi teel. Tunnis pidid kõik rühmad oma projekte esitlema. Meie rühm ei esitlenud, kuna selleks hetkeks ei jõudnud oma seni tehtud tööd ümber teha. Õppejõud soovis meile edu ning tegime plaani, et esitame oma tööd järgmises tunnis.
+
+### 18.04.25 Ümbertegemine
+18.04 hüppasime kõik oma kodudest Discordi kõnne ning hakkasime algusest peale pihta. Alustasime Infosüsteemidega. Kirjelduse ning põhiprotsessid pidime ümber tegema, sellega koos vajasid ka kõik diagrammid muutusi. Nüüdseks on meil vaid kolm põhiprotsessi. Sisuliselt sai kogu dokument ümber tehtud. 

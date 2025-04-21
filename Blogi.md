@@ -149,4 +149,6 @@ Selle nädala infosüsteemide loeng toimus Zoomi teel. Tunnis pidid kõik rühma
 
 ### 18.04.25 Ümbertegemine
 18.04 hüppasime kõik oma kodudest Discordi kõnne ning hakkasime algusest peale pihta. Alustasime Infosüsteemidega. Kirjelduse ning põhiprotsessid pidime ümber tegema, sellega koos vajasid ka kõik diagrammid muutusi. Nüüdseks on meil vaid kolm põhiprotsessi. Sisuliselt sai kogu dokument ümber tehtud.
-Järgmisena hakkasime tegelema IxD ülesannetega. Pidime muudatusi tegema oma wireframeides ning tegime kasutajalood ümber (rohkem "barebones", iga interaktsioon tähendab uut kasutajalugu), nüüd on neid lugusid 51. Alustasime ka Figmas prototüübiga. 
+Järgmisena hakkasime tegelema IxD ülesannetega. Pidime muudatusi tegema oma wireframeides ning tegime kasutajalood ümber (rohkem "barebones", iga interaktsioon tähendab uut kasutajalugu), nüüd on neid lugusid 51. Alustasime ka Figmas LoFi prototüübiga. Nüüd on veel jäänud testimine, mis jääb kahjuks järgmisesse nädalasse kuna aega lihtsalt ei ole ning peame ootama, et kõik tiimikaaslased saaksid oma prototüüp ülesande valmis.
+
+### 

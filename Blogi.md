@@ -167,7 +167,7 @@ Loeng teemal HiFi prototüüpide hindamine. Kasutatavus ja Kasulikkus. Heuristil
 Infosüsteemides oli viimane loeng/praktikum, järgmisel korral on eksam ning peame oma projekti kallal aine raames tehtud tööd esitlema. Loengus pidime välja valima millist arendusmetoodikat me kasutame. Jõudsime järeldusele, et teeme nii nagu praeguseni oleme teinud - waterfall-i ja SCRUM-i hübriid. Samuti vaatasime tunni jooksul tiimiga, milliseid raamistike kasutame - otsustasime react-i kasuks.
 
 ### Lisaks 
-Nädala jooksul tegi iga liige lõpuni oma LoFi testimise. Järgmiseks nädalaks jääb LoFi testimise kokkuvõtted ja järeldused.
+Nädala jooksul tegi iga liige lõpuni oma LoFi testimise. Järgmiseks nädalaks jääb LoFi testimise kokkuvõtted ja järeldused. Lisaks peame koos üle vaatama oma Infosüsteemide töö ning vajalikud muudatused hindamislehe järgi sisse viima.
 
 # Neljateistkümnes nädal 05.05.25 - 11.05.25 - Vaiko
 

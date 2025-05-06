@@ -158,9 +158,24 @@ Toimus praktikum, kus saime näidata ette oma LoFi prototüüpi (osaliselt). Me 
 ### Infosüsteemid
 Saime ette näidata oma ümber tehtud töö. Tundus, et uue kontseptsiooni mõistmine ning muudatuste üle vaatamine võttis õppejõul endalgi korralikult protsessoriaega, kuna tehtud muudatuste maht oli lihtsalt niivõrd suur - praktiliselt kogu semestri vältel tehtud töö. Küll aga saime positiivset tagasisidet ning saime ka oma ERD-diagrammi ette näidata. Kõik tundus selle juureski korralik, kuid ootame andmemudelite osas veel tellija tagasisidet. Saime praktikumis kolmekesi tehtud ka CRUD maatriksi, ehk tabeli, mis näitab, millistel kasutusjuhtudel on andmebaasis vaja milliseid õiguseid (Create, Read, Update, Delete). Järgmiseks nädalaks midagi selles aines teha ei jäänud.
 
-# Kolmeteistkümnes nädal 28.04.25 - 04.05.25
+# Kolmeteistkümnes nädal 28.04.25 - 04.05.25 - Vaiko
 
 ### Interaktsioonidisain
 Loeng teemal HiFi prototüüpide hindamine. Kasutatavus ja Kasulikkus. Heuristiline hindamine. Kuna meie rakenduse sihtgrupiks on administraatorid, siis lubas õppejõud meie testimise juures silma kinni pigistada, kui me ei leia kahtekümment administraatorit meie rakenduse testimiseks ja teeme selle ära vähemate testkasutajatega.
 
 ### Infosüsteemid
+Infosüsteemides oli viimane loeng/praktikum, järgmisel korral on eksam ning peame oma projekti kallal aine raames tehtud tööd esitlema. Loengus pidime välja valima millist arendusmetoodikat me kasutame. Jõudsime järeldusele, et teeme nii nagu praeguseni oleme teinud - waterfall-i ja SCRUM-i hübriid. Samuti vaatasime tunni jooksul tiimiga, milliseid raamistike kasutame - otsustasime react-i kasuks.
+
+### Lisaks 
+Nädala jooksul tegi iga liige lõpuni oma LoFi testimise. Järgmiseks nädalaks jääb LoFi testimise kokkuvõtted ja järeldused.
+
+# Neljateistkümnes nädal 05.05.25 - 11.05.25 - Vaiko
+
+### Interaktsioonidisain
+Praktikum teemal HiFi prototüüpide hindamine. Tunni jooksul tegime kõik oma testimiste kokkuvõtted - videote transkriptsioon, järeldused jne. Tegime tööd kogu 3 ja pool tundi. Õhtul saime oma aruande esitatud. Nüüd järgmiseks ongi oodata õppejõu tagasisidet ning 
+
+### Infosüsteemid
+07.05.25 toimus eksam, esitasime oma aine raames tehtud töö.
+
+### Lisaks
+06.05.25 broneerisime õpperuumi ning saime kõik kokku, et vaadata üle oma Infosüsteemide senini tehtud töö ning vajalikud muudatused sisse viia. Mõned üksikud asjad olid puudu - nt olekudiagrammid, andmebaasi peamenüü jne. Samuti oli vaja koos teha slaidid meie esitluseks. 

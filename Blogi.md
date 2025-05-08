@@ -175,7 +175,13 @@ Nädala jooksul tegi iga liige lõpuni oma LoFi testimise. Järgmiseks nädalaks
 Praktikum teemal HiFi prototüüpide hindamine. Tunni jooksul tegime kõik oma testimiste kokkuvõtted - videote transkriptsioon, järeldused jne. Tegime tööd kogu 3 ja pool tundi. Õhtul saime oma aruande esitatud. Nüüd järgmiseks ongi oodata õppejõu tagasisidet ning 
 
 ### Infosüsteemid
-07.05.25 toimus eksam, esitasime oma aine raames tehtud töö.
+07.05.25 toimus eksam, esitasime oma aine raames tehtud töö. Tagasiside oli üpris hea.
 
 ### Lisaks
-06.05.25 broneerisime õpperuumi ning saime kõik kokku, et vaadata üle oma Infosüsteemide senini tehtud töö ning vajalikud muudatused sisse viia. Mõned üksikud asjad olid puudu - nt olekudiagrammid, andmebaasi peamenüü jne. Samuti oli vaja koos teha slaidid meie esitluseks. 
+06.05.25 broneerisime õpperuumi ning saime kõik kokku, et vaadata üle oma Infosüsteemide senini tehtud töö ning vajalikud muudatused sisse viia. Mõned üksikud asjad olid puudu - nt olekudiagrammid, andmebaasi peamenüü jne. Samuti oli vaja koos teha slaidid meie esitluseks.
+
+07.05.25 peale infosüsteemide eksamit broneerisime ka õpperuumi neljast kaheksani, et teha algust oma HiFi prototüübiga. See oli ikka üpris raske - esimesed kaks tundi maadlesime git-iga. Üritasime endale selgeks teha branchid ja kuidas üldse koos sellist suuremahulist projekti teha. Kui git selge, alustasime koodi kirjutamisega. See oli ka omaette ülesanne, kuna me digimeedikud pole kunagi varem React-i puutunud, siis pidime kirjutama ja õppima samal ajal. Tarkvaraarendajad õnneks olid Reactiga natukene tuttavamad. Selle nelja tunniga saime tegelikult päris hea aluse paika.
+
+08.05.25 pärast oma kontrolltöid ja muid esitlusi, saime kella neljast tiimiga kokku ning hakkasime edasi arendama. Kavas on arendada kuni kella üheksani - kuna toode on vaja vähemalt reedeks valmis saada, et nädalavahetusel lasta kasutajatel testida. Seekord läks töö juba palju edukamalt. Otsustasime kasutada Extreme Programming metoodikat - sellest metoodikast saime teada viimases ettevõtte seminaris. Jagasime suuremad lehed kahe paari peale ära, ning ühe lihtsama lehe jätsime tiimikaaslasele ise tegemiseks. Nii käib meil konstantne codereview ning on kergem git-iga tegutseda. (Kaks pead on ikka parem kui üks). Proovisime ka lovely.dev-i AI mootorit, kuid mõistsime, et selle genereeritud toote struktuuri õppimine võtab liiga kaua aega ning selle edasiarendus läheb väga raskeks. 
+
+09.05.25 tegime "kodukontorit". Samamoodi XP metoodikaga discordi kaudu. Põhifookuse all on kasutajavaadete redigeerimine. 

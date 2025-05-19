@@ -191,3 +191,16 @@ Praktikum teemal HiFi prototüüpide hindamine. Tunni jooksul tegime kõik oma t
 Ei saanud hingerahu ja tegin umbes kella 19-st praeguseni kasutajavaate redigeerimise kallal tööd. Sain nii kaugele, et sain kõik asjad localStorage'st Reduxi store'i ümber tõstetud ja algelise redigeerimise võimaldatud. Saab seadmeid (igal seadmel indikaator ning ON ja OFF nupud) ruumi lisada, nende samade seadmete kaupa asjade suurusi muuta ja neid liigutada. Lisamiseks valmis on ka Seadme eemaldamise nupp. Optimeerisin kõige selle juures ka Routingut. Suureks saavutuseks pean seda, et kõik tehtud muudatused salvestatakse pidevalt ja kui minna seadmete juhtimise puu läbi konkreetse ruumi vaatesse, siis seal kuvatakse nupud nende asukohtade ja suurustega, nagu viimati redigeerides jäetud sai. Sain Redux-i ja Rnd library'dega vähemalt pinnapealselt tuttavaks. Kirun omaette seda, et meile kui digimeedikutele pole OOP-is frontend arenduseks vägagi olulisi asju õpetatud. Pean silmas JavaScripti raamistikke. Olgu selleks siis React või mingi muu raamistik, imelik on, et tarkvaraarendajatele on samal kursusel õpetatud ja meile pole. Või anti seda neile arendusplatvormides? Ma pole kindel. Ma olen väsinud. Head ööd.
 
 11.05.25
+
+Viisime läbi kasutajatestimise ning tegime esitluse Ixd tunni jaoks.
+
+# Viieteistkümnes nädal (viimane sissekanne enne juunit) 12.05.25 - 18.05.25 - Vaiko
+
+### Interaktsioonidisain
+
+Olime esimesed kes esitasid oma tööd. Esitlus läks hästi, saime 10 punkti. Kert puudus ning peab õppejõuga eraldi rääkima.
+18.05 saime ka tagasiside oma HiFi kohta, dokumendis viisime parandused sisse ning saime aine läbitud.
+
+### Lisaks
+
+Järgmine nädal toimub eksam OOP-is kus iga tiimi liige peab näitama mis osa projektist tema tegi, selle järgi antakse ülesanded ning peame midagi projektis muutma. Nüüd on vaja ainult juunit oodata.

@@ -1,4 +1,4 @@
-See on meie projekti blogi. Selles failis on kõik postitused. 
+See on meie projekti semestri vältel peetud blogi. Selles failis on kõik semestri jooksul kirjutatud postitused. 
 
 
 # Esimene postitus - Vaiko

@@ -1,6 +1,5 @@
 ## Esmaspäev - 09.06.2025
 Täna tarkvaraarenduse projekti arenduse esimene päev. Hommikul kohale tulles on motivatsiooni laes kuid päeva jooksul oli kerge langus. Isiklikult tunnen, et projekti arenduse osa on kindlasti suur väljakutsumus, sest siiani pole kogemust kuidas üles seada sellist backendi mida meil just vaja on ja PHP kogemus on täiesti puudulik. Kindlasti oleks võinud semestri jooksul ennast kurssi viia, kuid ei tahtnud teisi aineid unarusse jätta ja ei teadnud, et meie backEnd tuleb PHP-s. Õnneks on meil abiks Peter, kellelt on võimalik selle kahe nädala jooksul nii mõndagi õppida.
-<br/>
 asd
 
 ## Teisipäev - 10.06.2025

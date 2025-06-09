@@ -4,5 +4,4 @@ Meie oleme tiim 2. Tiimi liikmeteks on:
 - Martin Sütt
 - Armin Jaemaa
 - Kert-Jan Ots
-
-ning hiljuti tiimiga liitunud Peter Saan.
+- Peter Saan (liitus tiimiga praktikumi ajaks)

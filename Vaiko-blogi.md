@@ -4,6 +4,8 @@ Täna oli minu jaoks väga aeglane päev. Sain aimu, mis asi on SCRUM täpsemalt
 
 ## Teisipäev - 10.06.2025
 
+Täna alustasime koodi kirjutamisega. Mulle ei olnud kohe eraldi isiklikku ülesannet, minu ja Mattiase ülesandeks oli frontendiga alustada - valmis teha default kasutajavaade ja sisse-logimine. Mattias hakkas kiirelt tööle ning ma ei osanud kuskilt alustada ja tundsin, et istun siin tühja. Üks hetk sain aru, et mõistlikum oleks XP-d teha. Ühendasin ühe arvutiga ära kaks monitori, kaks hiirt ja kaks klaviatuuri ning hakkasime tegutsema. Kahekesi saime väga kiirelt ülesanded valmis. Kui on konstantne "koodikontroll", on ikka kõvasti kergem asju teha. Kahekesi saime mõtteid bounce-ida ning jõudsime palju ilusama kasutajaliideseni kui meil HiFi prototüübis oli. Täna oli kasulik päev ning meeleolu on väga hea.
+
 ## Kolmapäev - 11.06.2025
 
 ## Neljapäev - 12.06.2025

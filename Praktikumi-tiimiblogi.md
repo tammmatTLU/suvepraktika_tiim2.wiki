@@ -9,6 +9,8 @@ Arutasime läbi andmebaasi ning viisime oma uue tiimikaaslase kurssi oma projekt
 
 Alustasime koodi kirjutamisega. Backendi kutid alustasid API implementeerimise, Dockeri püsti panemise ja testandmete genereerimisega. Frontend alustas sisselogimiselehe ning puldivaatega. Päeva lõpuks saime valmis puldivaate ning sisselogimise lehe. Backendi ülesanded jäid pooleli ning plaaniks on homme jätkata. Frontendi homset plaani mõtleme homme.
 
+Homme kell 13:30 on planeeritud ka kohtumine kliendiga, loodame et saame veidi tehnilisemast poolest rääkida ning saame kliendilt tagasisidet oma senini tehtud tööle.
+
 
 ### Kolmapäev, 11.06.2025
 

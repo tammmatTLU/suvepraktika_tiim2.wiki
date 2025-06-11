@@ -16,6 +16,13 @@ Homme kell 13:30 on planeeritud ka kohtumine kliendiga, loodame et saame veidi t
 
 Koodi kirjutamine jätkub. Backend jätkab oma ülesannetega ning frontend teeb valmis basic struktuuri. Päeva lõpuks loodame, et saame valmis API ning saame ühendada backendi ja frontendi ning reaalseid näidisandmeid kasutada.
 
+### Päeva lõpp
+Testandmed said andmebaasi seedingut kasutades sisse laetud. Samuti sai vahetatud kasutusel olev DB Postgresql-lt MariaDB-le. Docker sai viimaks üles seatud ning saame selle homsest hommikust kasutusele võtta.
+
+Kliendiga kohtumisel sai meie uus liige Peter ka Meelisega tuttavaks ning saime seal asjad viimaks veidi sügavama tehnilise detailsusega läbi räägitud. Arutasime tagasiside põhimõttelise töö üle, arutasime veelkord kasutajaliidese ja pakutava funktsionaalsuse nõuete üle ning kinnitasime soovitavate raamistike kasutamise võimalikkust. Veel said eraldi räägitud "kasutajate" ehk pultide autenitimine, uute pultide loomine ning olemasolevate seadistuste kopeerimine mõnele teisele puldile. Veel sai räägitud kasutajaandmete vahetamisest (change password fuktsionaalsus) ning sellest, kuidas me plaanime salvestada iga puldi kujunduslikud parameetrid andmebaasi (redigeerimisel salvestatakse jooksvalt React-redux store'i iga elemendi kohta kujunduslike omaduste, nagu nt. positsiooni, suuruse, kirjatüübi ja värvi kohta andmeid ning "Salvesta" nupu vajutamisel saadetakse API-le batchina iga elemendi kohta üks redux'i store'i "state" JSON kujul, mis salvestatakse vastava kirje atribuudina "button_instance" tabelis. Selle loogika kasutamiseks tuleb ilmselt lugeda veel redux'i enda dokumentatsiooni ning mõelda läbi ka nuppude lisamise ja kustutamise võimalused.)
+
+Homseks on plaan selline, et viime teineteist hommikul üksteise saavutustega kurssi ning võtame ühiselt kasutusele nüüdseks üles seadistatud Docker'i. Seejärel hakkame siduma backendi ja frontendi, et kasutada juba andmebaasis olevaid testandmeid. Selleks tuleb luua vajalikke funktsionaalsusi pakkuvad API otspunktid ning jätkata frontendis Reacti rakenduse ehitamist ja implementeerida olemasolevatel lehtedel API päringute kasutamine andmetega manipuleerimiseks. Algselt lihtsalt GET päringud rippmenüüde valikute ning seadmete kontroll-elementide genereerimiseks ning hiljem ka tehtud muudatuste salvestamiseks (milleks tuleks omakorda alguses redux kasutusele võtta).
+
 ### Neljapäev, 12.06.2025
 
 ### Reede, 13.06.2025

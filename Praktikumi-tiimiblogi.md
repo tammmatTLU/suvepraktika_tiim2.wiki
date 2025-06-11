@@ -7,7 +7,12 @@ Arutasime läbi andmebaasi ning viisime oma uue tiimikaaslase kurssi oma projekt
 
 ### Teisipäev, 10.06.2025
 
+Alustasime koodi kirjutamisega. Backendi kutid alustasid API implementeerimise, Dockeri püsti panemise ja testandmete genereerimisega. Frontend alustas sisselogimiselehe ning puldivaatega. Päeva lõpuks saime valmis puldivaate ning sisselogimise lehe. Backendi ülesanded jäid pooleli ning plaaniks on homme jätkata. Frontendi homset plaani mõtleme homme.
+
+
 ### Kolmapäev, 11.06.2025
+
+Koodi kirjutamine jätkub. Backend jätkab oma ülesannetega ning frontend teeb valmis basic struktuuri. Päeva lõpuks loodame, et saame valmis API ning saame ühendada backendi ja frontendi ning reaalseid näidisandmeid kasutada.
 
 ### Neljapäev, 12.06.2025
 

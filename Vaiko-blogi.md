@@ -8,7 +8,10 @@ Täna alustasime koodi kirjutamisega. Mulle ei olnud kohe eraldi isiklikku üles
 
 Pikalt muretsesin, et kuidas lahendada sellist situatsiooni, kui ühes auditooriumis on kaks pulti ning mõlemale puldile on vaja saata tagasisidet seadmete olekute kohta. Tänase jooksul leidsin sellise Reacti contexti nagu WebSocket (https://blog.stackademic.com/websockets-and-react-wscontext-and-components-subscription-pattern-4e580fc67bb5), mis sisuliselt lahendaks meie "kahe puldi" probleemi. See kontekst kuulab kui on mõni staatuse muudatus ning edastab selle teistele komponentidele, mis on "subscribed". See väldiks backendis pollimist ning on teoorias tegelikult hea lahendus meie situatsioonis. Pean nüüd uurima kuidas seda implementeerida ning kas see ka praktikas meid aitaks.
 
+Homne plaan on "vaatab jooksvalt", arvatavasti üritame aidata backendiga ning kui selle valmis saame siis ühendame puldi vaate backendiga.
+
 ## Kolmapäev - 11.06.2025
+
 
 ## Neljapäev - 12.06.2025
 

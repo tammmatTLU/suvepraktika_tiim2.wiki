@@ -15,7 +15,11 @@ Täna ei jõudnud otseselt palju ära tehtud, kuid usun ( ja tunnen ), et vaatam
 <br/>
 <strong>Edasine:</strong> Homme on plaanis Docker tööle saada, et saaksime kõik ühele järjele. Samuti vaja andmebaasi luua testandmed, arvatavasti kasutame selle jaoks seeder-it. Veel oleks vaja teha juurde API otspunkte, kuna hetkel on meil ainult GET-id. 
 ## Kolmapäev - 11.06.2025
-
+<strong>Tänane arendus:</strong> Terve tänane päev läks andmebaasi testandmete panemise jaoks. Selleks otsustasime kasutada seederit millega siis mina tegelesin. Esimesed 2 tundi olid üpris kiired ja tegusad, kuid siis hakkasid tulema näpuvigadest errorid. Nende errorite parandamine läks välja päeva lõpuni, põhilised errorid olid "case mismatch" ja reference errorid, mida siis pidi entity-tes ja seeder failides parandama. Päeva lõpu poole, aitas mind 90% hädast välja AI.
+<br/>
+<br/>
+<strong>Edasine:</strong> Homme on plaanis teha API otspunktid, et saaks hakata andmeid frontEndi saatma. Kindlasti peab külma närviga ka üle vaatama andmed mis andmebaasi läksid, sest peale seedimist oli serotoniin laes ja kõik tundus õige, isegi kui tegelt ei olnud :).
+Lisaks on vaja API otspunktide dokumentatsioonile seletused, et seda oleks lihtsam lugema.
 ## Neljapäev - 12.06.2025
 
 ## Reede - 13.06.2025

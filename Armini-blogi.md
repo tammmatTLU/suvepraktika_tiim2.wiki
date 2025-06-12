@@ -21,7 +21,15 @@ Täna ei jõudnud otseselt palju ära tehtud, kuid usun ( ja tunnen ), et vaatam
 <strong>Edasine:</strong> Homme on plaanis teha API otspunktid, et saaks hakata andmeid frontEndi saatma. Kindlasti peab külma närviga ka üle vaatama andmed mis andmebaasi läksid, sest peale seedimist oli serotoniin laes ja kõik tundus õige, isegi kui tegelt ei olnud :).
 Lisaks on vaja API otspunktide dokumentatsioonile seletused, et seda oleks lihtsam lugema.
 ## Neljapäev - 12.06.2025
-
+(Eilne blogi oli mul ära kadunud, arvatavasti ei salvestanud see ära (loe: Armin ei salvestanud seda väsinu peaga ära). Selle pärast ka kolmapäevane blogi nii kidur, sest kirjutasin seda päev hiljem. Todo hetkel: Kolmapäevane päev korralikult meelde tuletada ja blogi uuesti korda teha )
+<br/>
+<br/>
+<strong>Tänane arendus:</strong> Kuna eile sai andmebaas testandmeid täis, siis täna tuli välja, et ikkagist läks midagi nässu. Symfony laseb teha Tabeleid ja atribuute, kuid mina (kilplane) lisasin atribuute tehes juurde ka ID (tegin kilplase tööd), mis tekitas sellise olukorra, et andmebaasi läks nt: ruum_id_id :( Sellest tulenevalt, läks ka tänane päev puhtalt andmebaasi purge-imise peale ja uuesti õles ehitamise peale, kus pidin ka andmebaasi paari tabelit muutma, ning seoses sellega ka seeder faile. Põhiline mure, mis oli ka eile, et symfony ei lisanud relationshipe tehes entity-le suurt tähte, mis tekitas jällegist "case mismatch" error-i. Kuna seekord oli meie projekt ka üleval dockeris, siis mul tekitas päris palju segadust, kus ja kuidas ma saan nüüd enda plähmerdise korda teha. Kuna dockeri failidesse sain andmebaasi muudatusi teha siis, kui backend töötas. Kuid kui läksin dockeri failidesse terminalis, siis otsustas see kokku joosta :). Lõpuks sain aru, et pean docker-compose failist ära võtma need failid mida ma tahtsin eraldi jooksutada, sest oli vaja enne teha eraldi migration, siis sai docker käima panna nii, et see teeb selle ise vajadusel ära ja laeb andmed.
+<br/>
+Lisaks sain päeva lõpuks rohkem aru kuidas API otspunkte hakata tegema, alguses näitas tühjasid bracketeid, selgus, et pean array_map kasutama, kui kasutan symfony ORM (ise sql lauset kirjutades seda probleemi pole).
+<br/>
+<br/>
+<strong>Edasine:</strong> NÜÜD siis homme tahaks hakata tegelema dokumentatsiooni ja API otspunktidega, sest siiani on tunne, et olen natukene meie tiimi frontEndi alt vedanud enda plähmerdistega. Põhipingutus on nendel otspunktidel mida saaks ka juba homme kasutada ja läbi proovida. Kindlasti peab ka üle vaatama tabelite vahel olevad seoses ( sest 3 on kohtu seadus :) ) 
 ## Reede - 13.06.2025
 
 ## Esmaspäev - 16.06.2025

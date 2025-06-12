@@ -14,7 +14,7 @@ Homne plaan on "vaatab jooksvalt", arvatavasti üritame aidata backendiga ning k
 
 Tänane päev läks juba palju edukamalt. Tegime valmis nö kondikava kuhu saame asju edasi implementeerida kui backendi mehed oma asjad enamvähem valmis saavad. Kõige raskem osa on veel ees - kasutajaliidese redigeerimine, nuppude lohistamine jne (ma arvan, et selle peale läheb ca 3-4 päeva). Saime rääkida ka oma kliendiga. Olin väga õnnelik selle üle, et ei pea asju uuesti/ümber tegema ja tegelikult liigume õiges suunas. Tänase jooksul sain Reacti selgemaks. Jirasse said kirja ka meie järgmised ülesanded - lõviosa ongi kasutajaliidese redigeerimise kohta. 
 
-Ma olen tänase päevaga väga rahul, päev muidu algas väga aeglaselt - hommik oli väga raske ning tegelikult ei tahtnud üldse kohale tulla, aga pärast lõunasööki tuli energia ja uus motivatsioon ning töö hakkas uue hooga pihta. Homme teeme algust kasutajaliidese redigeerimisega, loodetavasti saame lisada ka näidisandmed ja API päringud.
+Ma olen tänase päevaga väga rahul, päev muidu algas väga aeglaselt - hommik oli väga raske ning tegelikult ei tahtnud üldse kohale tulla, aga pärast lõunasööki tuli energia ja uus motivatsioon ning töö hakkas uue hooga pihta. Homme teeme algust Redux store-iga, loodetavasti saame lisada ka näidisandmed ja API päringud.
 
 ## Neljapäev - 12.06.2025
 

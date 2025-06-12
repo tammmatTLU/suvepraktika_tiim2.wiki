@@ -10,7 +10,7 @@ Samal ajal kui API implementeerimisega tegelesin, genereeris Armin migratsioonid
 Täna ma arendustöös ei osalenud, kuna olin isiklikel põhjustel eemal. Küll aga vaatasin üle kõik päevalõpuks tehtud commitid ülejäänud meeskonna poolt ja uurisin neilt, et mida nad targemaks said pärast kliendiga suhtlemist. Docker on nüüd püsti ja edaspidine arendustöö on mugavam. Samuti andsid nad mulle ülevaate sellest, mis veel tehtud sai ja mis ootab meid ees homme.
 
 ## Neljapäev - 12.06.2025
-Hommikul jooksutasin ka mina enda arvutis esmakordselt dockeris meie projekti. Hakkasime tegelema testandmete genereerimisega ja alguses tekkis selline olukord, kus igal kirjel oli 2 id-d (nt room_id_id), kuid lõuna paiku sai see probleem lahendatud. Pärast seda suhtlesime frontendi poistega ja küsisime neilt, et milliseid andmeid oleks kõige kiiremini vaja andmebaasist kätte saada, et neid frontendis kuvada olemasolevate lehtedega testimiseks.
+Hommikul jooksutasin ka mina enda arvutis esmakordselt dockeris meie projekti. Hakkasime tegelema testandmete genereerimisega ja alguses tekkis selline olukord, kus igal kirjel oli 2 id-d (nt room_id_id), kuid lõuna paiku sai see probleem lahendatud. Pärast seda suhtlesime frontendi poistega ja küsisime neilt, et milliseid andmeid oleks kõige kiiremini vaja andmebaasist kätte saada, et neid frontendis kuvada olemasolevate lehtedega testimiseks. Palju läks aega raisku dockeri jamadega ja ma möllasin kokku mingi 4 tundi probleemidega, mis ei lasknud mul isiklikus arvutis dockerit käimagi saada. Tegime algsed custom repo päringuid nagu getById kasutajatele, et authentication-i osaga saaks edasi liikuda.
 
 ## Reede - 13.06.2025
 

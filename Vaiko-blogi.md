@@ -14,9 +14,13 @@ Homne plaan on "vaatab jooksvalt", arvatavasti üritame aidata backendiga ning k
 
 Tänane päev läks juba palju edukamalt. Tegime valmis nö kondikava kuhu saame asju edasi implementeerida kui backendi mehed oma asjad enamvähem valmis saavad. Kõige raskem osa on veel ees - kasutajaliidese redigeerimine, nuppude lohistamine jne (ma arvan, et selle peale läheb ca 3-4 päeva). Saime rääkida ka oma kliendiga. Olin väga õnnelik selle üle, et ei pea asju uuesti/ümber tegema ja tegelikult liigume õiges suunas. Tänase jooksul sain Reacti selgemaks. Jirasse said kirja ka meie järgmised ülesanded - lõviosa ongi kasutajaliidese redigeerimise kohta. 
 
-Ma olen tänase päevaga väga rahul, päev muidu algas väga aeglaselt - hommik oli väga raske ning tegelikult ei tahtnud üldse kohale tulla, aga pärast lõunasööki tuli energia ja uus motivatsioon ning töö hakkas uue hooga pihta. Homme teeme algust Redux store-iga, loodetavasti saame lisada ka näidisandmed ja API päringud.
+Ma olen tänase päevaga väga rahul, päev muidu algas väga aeglaselt - hommik oli raske ning tegelikult ei tahtnud üldse kohale tulla, aga pärast lõunasööki tuli energia ja uus motivatsioon ning töö hakkas uue hooga pihta. Homme teeme algust Redux store-iga, loodetavasti saame lisada ka näidisandmed ja API päringud.
 
 ## Neljapäev - 12.06.2025
+
+Nüüdseks on rutiin juba välja kujunenud. Täna tegime tagasinupu ning alustasime Redux store-iga. Väga raske on nii "tühja" koodi kirjutada (ning samal ajal seda õppida) kui reaalselt kontrollida ei saa, kas asi toimib. Siiani ootame backendi meeste API punkte ning testandmeid. Tahaksime need juba ära ühendada, et saaksime normaalselt edasi liikuda. Täna juhtus ka väike äpardus kus Mattias kustutas terve frontendi kausta ära. Pidime selle restore-ima. Unevõlg on üsna suur ja väsimus kipub peale. 
+
+Meie töö ongi praegu nö "pausil", sest kõik kood mida me kirjutame sõltub backendist. Üsna mõttetu oleks kirjutada, kui pärast peaksime kõik täielikult ümber tegema. 
 
 ## Reede - 13.06.2025
 

@@ -13,6 +13,7 @@ Täna ma arendustöös ei osalenud, kuna olin isiklikel põhjustel eemal. Küll 
 Hommikul jooksutasin ka mina enda arvutis esmakordselt dockeris meie projekti. Hakkasime tegelema testandmete genereerimisega ja alguses tekkis selline olukord, kus igal kirjel oli 2 id-d (nt room_id_id), kuid lõuna paiku sai see probleem lahendatud. Pärast seda suhtlesime frontendi poistega ja küsisime neilt, et milliseid andmeid oleks kõige kiiremini vaja andmebaasist kätte saada, et neid frontendis kuvada olemasolevate lehtedega testimiseks. Palju läks aega raisku dockeri jamadega ja ma möllasin kokku mingi 4 tundi probleemidega, mis ei lasknud mul isiklikus arvutis dockerit käimagi saada. Tegime algsed custom repo päringuid nagu getById kasutajatele, et authentication-i osaga saaks edasi liikuda.
 
 ## Reede - 13.06.2025
+Täna hilinesin arendusele u. 3h ja enesetunne on selle koha pealt halb, kuna oleksin võinud täna arendusse rohkem panustada. Kui kooli jõudsin, siis aitasin Peteril backendis autentimiseks vajalikke muudatusi sisse viia - lõin uue tabeli Token (mille sidusin User kasutajaga, millega saab rakendus checkida lehtede vahel liikumisel, kas kasutajal on valid token olemas ehk nad on sisse logitud või mitte). Samuti kirjutasin tokeni genereerimiseks vajaliku faili, mida Peter autentimise controlleris rakendas.
 
 ## Esmaspäev - 16.06.2025
 

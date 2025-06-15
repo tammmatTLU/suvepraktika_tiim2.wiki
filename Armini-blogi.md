@@ -38,6 +38,8 @@ Lisaks sain päeva lõpuks rohkem aru kuidas API otspunkte hakata tegema, alguse
 ## Reede - 13.06.2025
 <strong>Tänane arendus:</strong> Täna siis sain jälle andmeid vaadatud. Korrastasin seedimise faili, et frontEndile oleks algselt redux state salvestatud õigel kujul, suvaliste andmetega. Samuti hakkasin API otspuntkide dokumendatsiooni kirjutama, et iga otspunkti juures oleks olemas miks see on tehtud ja mida sealt kätte saab. Tulevikus kui tulevad POST otspunktid, siis peab meeles hoidma, et dokumentatsiooni kindlasti saaks kirja ka andmekujud mida saatma peab.
 <br/>
+Seoses kooli lõpetamisega, pidin täna kahjuks arenduse juurest ära minema 15:00. 
+<br/>
 <br/>
 <strong>Esimene nädal:</strong> Esimene nädal oli minu jaoks kuidagi aeglane. Ei ole selline tunne, et ma suutsin panustada piisavalt meie tööse, sest suht tihit sattus midagi üllatavat ette, millest kohe aru ei saanud ja pidi otsima parandusi. Aegajalt tekkis ka olukord, kus nt controllerite tegema hakates, sain aru, et keegi juba tegeleb nendega ja tühja topelt tööd ei tahaks teha. Loodan järgmine nädal rohkem ära teha.
 

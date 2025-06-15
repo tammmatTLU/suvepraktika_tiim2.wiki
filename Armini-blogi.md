@@ -21,7 +21,7 @@ Täna ei jõudnud otseselt palju ära tehtud, kuid usun ( ja tunnen ), et vaatam
 <strong>Edasine:</strong> Homme on plaanis teha API otspunktid, et saaks hakata andmeid frontEndi saatma. Kindlasti peab külma närviga ka üle vaatama andmed mis andmebaasi läksid, sest peale seedimist oli serotoniin laes ja kõik tundus õige, isegi kui tegelt ei olnud :).
 Lisaks on vaja API otspunktide dokumentatsioonile seletused, et seda oleks lihtsam lugema.
 ## Neljapäev - 12.06.2025
-(Eilne blogi oli mul ära kadunud, arvatavasti ei salvestanud see ära (loe: Armin ei salvestanud seda väsinu peaga ära). Selle pärast ka kolmapäevane blogi nii kidur, sest kirjutasin seda päev hiljem. Todo hetkel: Kolmapäevane päev korralikult meelde tuletada ja blogi uuesti korda teha )
+(Eilne blogi oli mul ära kadunud, arvatavasti ei salvestanud see ära (loe: Armin ei salvestanud seda väsinu peaga ära). Selle pärast ka kolmapäevane blogi nii kidur, sest kirjutasin seda päev hiljem.
 <br/>
 <br/>
 <strong>Tänane arendus:</strong> Kuna eile sai andmebaas testandmeid täis, siis täna tuli välja, et ikkagist läks midagi nässu (Nii palju siis sellest, et midagi ei jää homse varna). Symfony laseb teha Tabeleid ja atribuute terminalis ja genereerib ise entity-d ja repositooriumid, ning nende sisse ka kõik vajaminevad kirjed ja ühendused, kuid mina (kilplane) lisasin atribuute tehes juurde ka ID (tegin kilplase tööd), mis tekitas sellise olukorra, et andmebaasi läks nt: ruum_id_id :( Sellest tulenevalt, läks ka tänane päev puhtalt andmebaasi purge-imise (lihstalt entityd ja repository-d kustutada ja uuesti teha) peale ja uuesti üles ehitamise peale, kus pidin ka andmebaasi paari tabelit muutma, ning seoses sellega ka seeder faile. Põhiline mure, mis oli ka eile, et symfony ei lisanud relationshipe tehes entity-le suurt tähte, mis tekitas jällegist "case mismatch" error-i. Kuna seekord oli meie projekt ka üleval dockeris, siis mul tekitas päris palju segadust, kus ja kuidas ma saan nüüd enda plähmerdise korda teha. Kuna dockeri failidesse sain andmebaasi muudatusi teha siis, kui backend töötas, Kuid kui läksin dockeri failidesse terminalis, siis otsustas see kokku joosta :). Lõpuks sain aru, et pean docker-compose failist ära võtma need commandid mida ma tahtsin eraldi jooksutada.
@@ -36,6 +36,10 @@ Lisaks sain päeva lõpuks rohkem aru kuidas API otspunkte hakata tegema, alguse
 <br/>
 <strong>Õhtu:</strong> Kuna veits jäi kripeldama, et ei ole jõudnud meie forontEndile veel mingeid korralikke otspunkte luua, siis täna õhta ma vaatasin juba meie andmebaasile ja olemasolevatele otspunktidele kriitiliselt peale ( muidugi veits väsinud peaga, aga ikkagist selgema pilguga kui peale 4 tundi debuggimist ). Tegin juurde otspunktid seadmete leidmiseks ja ühes kindlas ruumis olevate seadmete leidmiseks, et homme saaks alustada nagu hüppelaualt :)
 ## Reede - 13.06.2025
+<strong>Tänane arendus:</strong> Täna siis sain jälle andmeid vaadatud. Korrastasin seedimise faili, et frontEndile oleks algselt redux state salvestatud õigel kujul, suvaliste andmetega. Samuti hakkasin API otspuntkide dokumendatsiooni kirjutama, et iga otspunkti juures oleks olemas miks see on tehtud ja mida sealt kätte saab. Tulevikus kui tulevad POST otspunktid, siis peab meeles hoidma, et dokumentatsiooni kindlasti saaks kirja ka andmekujud mida saatma peab.
+<br/>
+<br/>
+<strong>Esimene nädal:</strong> Esimene nädal oli minu jaoks kuidagi aeglane. Ei ole selline tunne, et ma suutsin panustada piisavalt meie tööse, sest suht tihit sattus midagi üllatavat ette, millest kohe aru ei saanud ja pidi otsima parandusi. Aegajalt tekkis ka olukord, kus nt controllerite tegema hakates, sain aru, et keegi juba tegeleb nendega ja tühja topelt tööd ei tahaks teha. Loodan järgmine nädal rohkem ära teha.
 
 ## Esmaspäev - 16.06.2025
 

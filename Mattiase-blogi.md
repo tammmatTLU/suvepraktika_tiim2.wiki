@@ -28,8 +28,11 @@ Peale pikka reduxiga jändamist tegime lõunapausi. Lõunapausiks olid täna aju
 Homme tahaks viimaks need esimesed API ühendused luua, et me saaks hakata reaalselt kasutama andmebaasis olevaid andmeid. Seni oleme teinud põhimõtteliselt puhast Reacti ja pannud ennast API ühendusteks võimalikult valmis.
 
 ## Reede - 13.06.2025
+Kätte on jõudnud esimese nädala viimane päev ja n.ö arenduse keskpunkt. Tegelikult arvasin, et oleme selleks ajaks kaugemale jõudnud. Tänasega alustasime Vaikoga kasutajaliidese redigeerimise loomist, implementeerides react-rnd mooduli, tegemaks elemendid lohistatavaks ja nende suurused muudetavaks. Lisaks tegime store'is muudatusi eristamaks omavahel tavalisi span elemente ja button elemente (mis on seotud button templateiga ja mille kohta salvestatakse igaühe kohta eraldi redux state andmebaasis erinevalt spannidest). Lisasime nuppude lisamise funktsionaalsuse, kus oli probleemiks loodud elemendi id määramine. Kuna kell oli selleks ajaks kui lõpetasime juba umbes 17, otsustasime ära minna. Veetsime poole tee märgistamiseks Vaiko ja Martiniga linnas aega. Järgmisel nädalal on vaja hakata looma vajalikke API otspunkte, et me saaks frontendi ja backendi omavahel korralikult siduda. Peter tegi vist terve päev autentimist.
 
 ## Esmaspäev - 16.06.2025
+
+
 
 ## Teisipäev - 17.06.2025
 

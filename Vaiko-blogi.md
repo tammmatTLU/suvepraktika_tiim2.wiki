@@ -30,6 +30,8 @@ Implementeerisime täna Redux store-i ning alustasime kasutajaliidese redigeerim
 
 Täna jätkasime tööd kasutajaliidese redigeerimisega. Alguses tegime väikese "refresheri", et mida eelmine nädal tegime. Mul oli täna meeletud allergiahood ning siiani on silmad punased ja kuivad, samuti pidin paari isikliku asjaga tegelema, niiet olin päeva alguses tagaplaanil, parandasin mõned bugid ära (uued elemendid "hüppasid" ekraani alla paremale). Lisasime uutele nuppudele kustutamise ja editimise võimaluse. Mattias käis vahepeal juuksuris ning selle ajaga tegin editimisesse uuesti malli valiku ning APIst nende fetchimise (juhul kui kasutaja tahab teist nupumalli kasutada) ning lisasin võimaluse muuta nuppude taustad läbipaistvaks. Hetkel tegeleme "grid"-iga. Klient soovis, et oleks võimalik valida kas elemente saab vabalt paigutada või on olemas "grid", kus elemendid jäävad kindla koha peale lukku. Üsna raske on õppida ainult AI abiga. Loogika kohaselt peaks kõik toimima (erroreid ei ole, kõik tundub loogiline) kuid tegelikult ei tööta. AI ei paku ka midagi tarka.
 
+Väike uuendus, jändasime megapikalt selle gridiga, lugesime dokumentatsiooni, kogu jutt mida AI meile rääkis oli vale ning tegelik õige property oli dragGrid. Proovisime ka seda ning ikka ei toiminud. Lõpuks märkasime, et olime seda propertyt muutnud ainult nuppudel. Gridi testimiseks kasutasime tavalisi tekste. Parandasin meie lolli vea ära ning kõik hakkas tööle nii nagu peab. See pisike asi võttis meil liiga kaua aega. Kell on ilmselgelt liiga palju ja rohkem täna kvaliteetset tööd ei tule.
+
 
 ## Teisipäev - 17.06.2025
 

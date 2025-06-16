@@ -24,6 +24,8 @@ Meie töö ongi praegu nö "pausil", sest kõik kood mida me kirjutame sõltub b
 
 ## Reede - 13.06.2025
 
+Implementeerisime täna Redux store-i ning alustasime kasutajaliidese redigeerimisega. Mattias oli põhiline "juht" kuna ta on Redux-iga palju tuttavam, mul oli suuresti õppimine, et mis mida teeb ning liidese bugidega kaasa aitamine. Sain giti selgemaks, kuna pidime välja mõtlema, miks Martini tehtud töö ära kadus - lõpuks leidsime, et ta ei olnudki commitinud oma tööd. Õhtuks saime ka ühendatud esimese API otspunkti, mis tegi liidese uuesti katki ning peame jälle parandusi otsima hakkama. Õhtu lõppes kell viis minu jaoks väga masendavalt. Lootsin, et saame rohkem tehtud ning kahtlen, et nelja päevaga projekti valmis saame. Ilmselt peame automatiseerimise täielikult välja jätma. Õhtul peale arendust, läksime tegime esimese nädala tähistamiseks ühed õlled.
+
 ## Esmaspäev - 16.06.2025
 
 ## Teisipäev - 17.06.2025

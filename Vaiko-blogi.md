@@ -39,6 +39,22 @@ Täna jätkasime ikka kasutajaliidese redigeerimisega. Plaaniks oli valmis saada
 
 ## Kolmapäev - 18.06.2025
 
+Hommikul uurisin mida teised eelmisel õhtul tegid. Tööd alustasime logi välja nupuga - tegime lihtsalt nupu kuna sisuline pool tuleb Peterilt, ta tegeleb autentimise ja tokenitega. Järgmisena tegelesime kõikide seadmete haldamise lehega (admin "ruum"). Tegime uue slice-i, uue elemendi buttonTemplate. buttonTemplateSlice-i lisasime ruumide fetchimise, et nupud grupeerida ruumide kaupa. Kõik andmed paiknevad nüüd ühes scrollable tabelis - lisasin ka filtrisüsteemi selleks kui on suur kogus erinevaid nuppe - saab otsida kas klassiruumi või malli kaudu.
+
+Mattiase eilsel koodil olid veel bugid sees. Probleem oli andmete parsimisega. Errorid tulenesid sellest, et meie "seeditud" (genereeritud testandmed) andmed olid valel kujul. Me parsisime neid teistmoodi. Kustutasime ära lihtsalt buttonInstance seedimise, ning saime parsimise parandatud. See "seedimine" oli suht mõttetu töö minu arvates. Me oleks ilma hakkama saanud ning see töö üksi võttis meie backendi meestel mingi 3-4 päeva. Selle ajaga oleks saanud API otspunkte ja kontrollereid teha ning äkki selle lisaajaga oleksime saanud toote täielikult valmis - praegu plaanikohaselt jääb meil ajapõhine automatiseerimine täielikult ära (kui me just homme ületunde ei tee).
+
+Lisasime ka ruumide fetchimise, enam ei ole ruumid hardcoded. Seal tekkis ka alguses probleem - kui valida ruum, siis url-i läheb ruum valel kujul ning 
+kuidagi tekkis meil infinite fetch loop (jäi buttoneid ja spane fetchima). Lahenduseks lisasime slicedesse loaded state-i. InitialState-i lisasime boolean väärtuse, mis on algselt false - kui tehakse ära thunk ja state on fulfilled (boolean muutub true-ks), alles siis hakkab pihta fetchmine.
+
+Okei lisana, see oli ka probleem. Leidsime, et me võtsime võtsime ruumide informationi, mitte useri (mida tegelikult oli vaja). Terve aja tahtsime valest kohast informatsiooni. Järjekordne loll viga, mida oleksime võinud kohe märgata.
+
+Päeva lõpu poole üritasime teha nii, et meie alguses tehtud roomSelect tuleks siis, kui valida "admin" ruum. Sellega tegelemine võttis päris kaua aega - loogika tundus korras olevat. Sellega oli ka loll viga. Küsisime ID-d, mitte userName-i.
+
+Tegime valmis ka vaadete kopeerimise. Toolbari lisasime uue nupu millega avaneb modal aken, sealt saab valida ruumi mille vaadet kopeerida. Selle saime rekordkiirusega valmis veel päeva lõpus, kuna muud modal aknad olid sisult üsna sarnased, siis saime copy-pasteda.
+
+Homme üritame ära teha nuppude grupeerimise (et saaks nt kõik klassiruumis olevad tuled ühe nupuga tööle panna)(kui me selle valmis saame, siis oleks kasutajaliidese redigeerimine otsast lõpuni valmis), tahaks täielikult valmis saada ka uute kasutajate loomise. Lisaks saame homme kokku kliendiga, ning peame tiimiga koos maha istuma ja lõpetamise dokumenti vaatama (readme korda, dokumentatsioon ja testid korda jne). Kui meil õhtul veel motivatsiooni ja energiat on, siis teeme valmis ka ajapõhise automatiseerimise. Väga nõme on projekti poolikuna esitada. Oleks see arendus-sprint 2. juunil alanud, oleksime rahulikult oma toote täismahus valmis saanud. Praegu läheb pisut kiireks.
+
+
 ## Neljapäev - 19.06.2025
 
 ## Reede ja reflekteeriv kokkuvõte - 20.06.2025

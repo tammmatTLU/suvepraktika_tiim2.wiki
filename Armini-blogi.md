@@ -52,11 +52,22 @@ Uuel nädalal enesetunne hea ja on plaan paljugi korda saata, et saaksime kõik 
 <strong>Edasine:</strong> Ütlen ausalt hetkel on edasine suht hägune, pean otspunktide kirjutamise ja loogikaga tegelema. Homme uurin ka jirat ja küsin meeskonnalt, et kust hakata edasist lahti arutama, sest mul endal kerge block praegu ees.
 
 ## Teisipäev - 17.06.2025
-<strong>Tänanae arendus:</strong> Täna sai korda tehtud reduxSpan salvestamine, kus alguses ei saanud backEnd õigesti kätte frontEndist tulevaid andmeid ja ei parsinud neid õigesti. Pärastlõunat sai tegeletud nuppude salvestamisega, mida tegime Martiniga kahekesti. Nuppude salvestamise loogiga tegime nii, et kui kasutaja salvestab nuppude asukohad ekraanil, siis backEnd kontrollib millised on uued nupub, milliste nuppude asukohad muutusid ja millised nupud on nüüd kadunud ekraanilt ning tegeleb vastavalt. Selleks kasutab backend nuppude küljes olevat array-d "reduxState". Võrdlemise tegime nuppude id järgi ja nuppude sisu ( reduxStore ) järgi.
+<strong>Tänanae arendus:</strong> Hommikul vaatasin scriptide tegemist, et saaksime teha testid, kas peale nupule vajutamist saab frontEnd õige tulemuse. Jõudsin ennelõunat valmis teha algse skripti mis suhtles frontendiga aga suur loogikat seal taga ei olnud.
+<br/>
+Pärast lõunat sai korda tehtud reduxSpan salvestamine, kus alguses ei saanud backEnd õigesti kätte frontEndist tulevaid andmeid ja ei parsinud neid õigesti. Pärastlõunat sai tegeletud nuppude salvestamisega, mida tegime Martiniga kahekesti. Nuppude salvestamise loogiga tegime nii, et kui kasutaja salvestab nuppude asukohad ekraanil, siis backEnd kontrollib millised on uued nupub, milliste nuppude asukohad muutusid ja millised nupud on nüüd kadunud ekraanilt ning tegeleb vastavalt. Selleks kasutab backend nuppude küljes olevat array-d "reduxState". Võrdlemise tegime nuppude id järgi ja nuppude sisu ( reduxStore ) järgi.
 <br/>
 Täna jäime natukene kauemaks peale 16:00, sest olid väikesed jälle väikesed probleemid frontEndist tulnud andmete parsimisega, kuna kasutasime testimiseks enda andmete kuju ja ei vaadanud mis reaalselt frontEndist tuleb. 
 
 ## Kolmapäev - 18.06.2025
+<strong>Tänanae arendus:</strong> Hommikul sai üle vaadatud nuppude salvestamine. Alguses oli võimalik salvestada andmebaasi autoingrementeeritud id järgi, kuid meil oli vajadus muuta see selliseks, et saame id ise luua. Sellega jooksin ka korra puusse, sest ei kontrollinud üle, kui suur id saab olla ( alguses oli lihstalt int ) ning pärast kui mul endal testides tekkis sellega probleeme, siis muutsin selle bigint peale. Samuti sai ka enne lõunat test-skript valmis, millel oli tavaline tulete sisse lülitamise loogika ja ühendus sai POST-iga. FrontEnd saadab buttonTemplateId, mille järgi on võimalik vaadata backendist selle nupu commandi, mida see tegema peaks. Selle järgi tulede skript teeb vastava toimingu, kas tuled sisse või välja (tundmatu command on ka võimalik). Samuti sai jälle ülevaadatud ja õpitud natukene bash skripte, nt kuidas saata argumente ja kuidas neid vastu võtta skripti sees.
+<br/>
+<br/>
+Pealelõunat sai hakata välja mõtlema sellist skripti, mis simuleeriks ootamist või aega võtvat tegevust, et ei oleks uuesti võimalik nuppu seni kasutada. Otsustasin selle jaoks kasutada streaming output-i. Tagasi vaadates oleks võinud teha ka pollimise või webSocket-i, kuid läks seekord nii. See võttis omajagu aega ja AI aitas mind päris palju, nii õpetamisel, sest bash skriptid ja php endiselt natukene uus, kui ka vigade leidmisel.
+<br/>
+<br/>
+<strong>Edasine arendus:</strong> Homme on plaanis vaadata üle skriptid ja ka meeskonnale tutvustada lähemalt. Samuti vaadata üle testimise dokumendid. Pealelõuna tahaks suuremas osas panustada reedeseks ettevalmistuseks.
+<br/>
+Siiani minu arust üks produktiivsemaid päevi minu poolt, sest ei olnud eelmiste päevade pahna vaja väga palju korda teha. Tunne hea, kuid veidi kardan, et nüüd, alles arenduse lõpus, hakkan vaikselt hoogu sisse saama. Kindlasti järgmisteks töödeks pean kõrvataha panema, et peab algusest peale ikka rohkem olema motiveeritud, sest lõpu poole tehtud töö nägemine on ikka päris hea.
 
 ## Neljapäev - 19.06.2025
 

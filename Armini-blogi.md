@@ -52,6 +52,9 @@ Uuel nädalal enesetunne hea ja on plaan paljugi korda saata, et saaksime kõik 
 <strong>Edasine:</strong> Ütlen ausalt hetkel on edasine suht hägune, pean otspunktide kirjutamise ja loogikaga tegelema. Homme uurin ka jirat ja küsin meeskonnalt, et kust hakata edasist lahti arutama, sest mul endal kerge block praegu ees.
 
 ## Teisipäev - 17.06.2025
+<strong>Tänanae arendus:</strong> Täna sai korda tehtud reduxSpan salvestamine, kus alguses ei saanud backEnd õigesti kätte frontEndist tulevaid andmeid ja ei parsinud neid õigesti. Pärastlõunat sai tegeletud nuppude salvestamisega, mida tegime Martiniga kahekesti. Nuppude salvestamise loogiga tegime nii, et kui kasutaja salvestab nuppude asukohad ekraanil, siis backEnd kontrollib millised on uued nupub, milliste nuppude asukohad muutusid ja millised nupud on nüüd kadunud ekraanilt ning tegeleb vastavalt. Selleks kasutab backend nuppude küljes olevat array-d "reduxState". Võrdlemise tegime nuppude id järgi ja nuppude sisu ( reduxStore ) järgi.
+<br/>
+Täna jäime natukene kauemaks peale 16:00, sest olid väikesed jälle väikesed probleemid frontEndist tulnud andmete parsimisega, kuna kasutasime testimiseks enda andmete kuju ja ei vaadanud mis reaalselt frontEndist tuleb. 
 
 ## Kolmapäev - 18.06.2025
 

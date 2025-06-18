@@ -68,6 +68,8 @@ Pealelõunat sai hakata välja mõtlema sellist skripti, mis simuleeriks ootamis
 <strong>Edasine arendus:</strong> Homme on plaanis vaadata üle skriptid ja ka meeskonnale tutvustada lähemalt. Samuti vaadata üle testimise dokumendid. Pealelõuna tahaks suuremas osas panustada reedeseks ettevalmistuseks.
 <br/>
 Siiani minu arust üks produktiivsemaid päevi minu poolt, sest ei olnud eelmiste päevade pahna vaja väga palju korda teha. Tunne hea, kuid veidi kardan, et nüüd, alles arenduse lõpus, hakkan vaikselt hoogu sisse saama. Kindlasti järgmisteks töödeks pean kõrvataha panema, et peab algusest peale ikka rohkem olema motiveeritud, sest lõpu poole tehtud töö nägemine on ikka päris hea.
+<br/>
+Siiani olen üritanud peale päevast arendust kodus arvutis mitte olla, rohkem värskes õhus olla ja arvuti võtan kätte ainult blogi kirjutamiseks. Seni tundub, et see on päris tõhus olnud. Päeval tundub palju rohkem aega olevat, rohkem saab tehtud ja otseselt järgmise päeva arendust ei sega, kui ikka eelmine õhtu natukene mõtled selle peale. Tänu sellele olen iga päev läinud värske peaga kooli ja arendusse sukeldunud.
 
 ## Neljapäev - 19.06.2025
 

@@ -32,8 +32,11 @@ Lõunapausiks olid kõikidel juba ajud täiesti süldid ja peale seda, kui kõig
 Pealelõunat sai esimesed API otspunktid valmis, kuid andmete saatmisega oli ikka probleem.
 
 Edasine plaan on frontEnd ja backEnd API otspunktide abil lõpuks ära ühendada, et saaks hakata tegelema reduxStore-i kuvamise ja salvestamisega andmetega, mis tulevad andmebaasist.
-## Reede, 13.06.2025
 
+## Reede, 13.06.2025
+Täna saime andmebaasi testanded sellisele kujule, mida frontEndi reduxStore kasutab. Samuti sai alguse kasutajaliidese redigeerimise loomine ja samuti eristasime button ja span elemendid, mida salvestatakse eraldi andmebaasi. Selleks lisasime user tabelisse uue kirje, nimega redux_span. Samuti sai alguse nuppude lisamise funktsionaalsus. Meie andmebaasi tuli veel üks kirje user tabelisse, nimega token. Token-it kasutame autentimise juures, mida kontrollitakse ka lehtede vahel liikumise juures ja toiminguid tehes. Tokeni genereerimiseks sai tehtud ka vajalik fail. 
+
+Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädalaga kaugemale kui tahtsime, kuid enesetunne on ikkagist hea, sest päris külgemööda see nädal kindlasti maha ei jooksnud. Kohati oli tunne, et jäämegi neid parandusi ainult tegema ja iga edasine funktsionaalsus mille loome, ükskõik kui hästi läbimõeldud see on, peame ikkagist parandusi hiljem tegema. Saime kõik midagi uut õppida ja järgmine nädal näitab, kas jäi ka midagi kahe kõrva vahele. Järgmine nädal peame tekitama võimaluse frontEndi ja backEndi omavaheliseks suhtluseks. 
 
 ## Esmaspäev - 16.06.2025
 

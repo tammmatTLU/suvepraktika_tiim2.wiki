@@ -25,6 +25,7 @@ Homseks on plaan selline, et viime teineteist hommikul üksteise saavutustega ku
 
 ## Neljapäev, 12.06.2025
 
+
 ## Reede, 13.06.2025
 
 ## Esmaspäev - 16.06.2025

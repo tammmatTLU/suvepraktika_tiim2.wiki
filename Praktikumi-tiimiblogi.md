@@ -32,6 +32,9 @@ Lõunapausiks olid kõikidel juba ajud täiesti süldid ja peale seda, kui kõig
 <br>
 <br>
 Pealelõunat sai esimesed API otspunktid valmis, kuid andmete saatmisega oli ikka probleem.
+<br/>
+<br/>
+Edasine plaan on frontEnd ja backEnd API otspunktide abil lõpuks ära ühendada, et saaks hakata tegelema reduxStore-i kuvamise ja salvestamisega andmetega, mis tulevad andmebaasist.
 ## Reede, 13.06.2025
 
 ## Esmaspäev - 16.06.2025

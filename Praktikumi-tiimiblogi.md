@@ -76,10 +76,12 @@ Täne päev läks puhtalt selle peale, et saaksime enda rakenduse tööle ilma d
 Kui saime sellega ühele poole, kell oli selleks ajaks 16:59, jooksime kiiresti meie kliendiga kohtuma, et ka talle tutvustada meie vinget rakendust. Muidugi siis, kui kliendile hakkasime ette näitama, nii mõnigi asi ei toiminud. Saime kliendilt rahustust, et igasuguste projektidega ongi nii, et ette planeeritud aeg on vaja korrutada 3x, omad järeldused teha ja see uuesti korrutada 2x. See on reaalsus kui kaua aega võib võtta. Hetke seisuga kaotasime korralikult arendamisest aega probleemide likvideerimiseks.
 
 
-##Interaktsiooni disain dokument:
+## Interaktsiooni disain aine dokument:
+
 [Interaktsiooni disain](https://github.com/tammmatTLU/suvepraktika_tiim2/blob/main/infoSys_IxD/Auditooriumite%20seadmete%20juhtimise_lülitamise%20lahendus%20.pdf)
 
-##Infosüsteemide dokument:
+## Infosüsteemide aluste aine dokument:
+
 [Infosüsteemid](https://github.com/tammmatTLU/suvepraktika_tiim2/blob/main/infoSys_IxD/Lõppdokument.pdf)
 
 ## Kokkuvõttev analüüs

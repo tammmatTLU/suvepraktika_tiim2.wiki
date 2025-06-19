@@ -43,6 +43,8 @@ Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädala
 Tänaseks oli meeskonna motivatsioon arusaadavalt väiksem kui esmaspäeval, sest sai vähem tehtud kui lootsime ja väga palju läks aega tekkinud probleemide likvideerimise peale. Kuid täna on plaanis ka reedene sotsialiseerumine meeskonnaga, et järgmisel nädalal sujuks arendamine paremini.
 
 ## Esmaspäev - 16.06.2025
+Esimene päev sellel nädala ja nagu oodatud, motivatsioon ja jälle laes ning plaan on teha võimalikult palju ära. BackEndi poistel on motivatsioon natukene madalam kui teistel, sest eelmine nädal ei saanud kõik eesmärgid täidetud ootuspäraselt.
+
 Täna saime aru, et reduxState seeditakse andmebaasi nii, et kõikidel on sama id. Selle parandamiseks pidime lihtsalt reduxState objekti loomise tõstma ümber õigesse kohta. Otsustasime, et reduxState-i id-ks saab date.now() funktsiooni tulemus, mis tagastab millisekundid alates 1.jaanuarist 1970. Valmis sai ka iga elemendi kustutamise ja redigeerimise nupp, et määrata igale elemendile tema värv, font, tekstisuurus, lisada teksti ja muuta nupu malli. Lisaks sai ka valmis võimalus sisse lülitada "snap to grid", et saaks nupud paigutada täpsemalt. Tänane põhiarutelu seisnes selles, et tegelikult igasuguste LLM-ide kasutamine arenduses on tore ja uhke küll, kuid kindlasti peab ka ise dokumendatsiooni lugema.
 
 Edasine plaan on valmis saada salvesta nupp ja nupu malli loomise võimalus ning kasutaja sisse/välja logimine.

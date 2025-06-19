@@ -54,4 +54,21 @@ Oled tubli, kui jõudsid kõik mõttega läbi lugeda!
 
 ## Neljapäev - 19.06.2025
 
-## Reede ja reflekteeriv kokkuvõte - 20.06.2025
+Oeh. Tänane päev oli täielik läbikukkumine. Hommikul alustasime kõigepealt readme korda tegemisega, sest see oli vaja 16:00ks valmis saada. Jõudsime siis tegemisega sinna maale, et oli vaja hakata tegema juhendit asja tööle panekuks ilma dockerit kasutamata. Saime selle ise esimest korda korralikult tööle(Vaiko sai ka enne oma läpparis, aga tal läks 4h aega error fixingu peale). Kell 16:00 oli kliendiga viimane kohtumine. Kutsusime ta kaitsmistele ka. Ta ei olnud pettunud ega midagi, aga mina kindlalt olen. Meil olid sellised plaanid tänaseks, et hoidku piip ja prillid. Tegelikult veetsime terve päeva (ma ei käinud isegi lõunal) projekti ilma dockerita käima saada üritades. Kõige hullem kogu asja juures on see, et ma ei saanud sellest jebimisest otseselt targemaks ka, sest kooli arvutil ma ikka lõpuks tööle ei saanud. Mingi internal server error oli kui teha api request ja isegi sinna maale jõudmine oli täielik pimedas metsas koperdamine. Oma läpakal proovides sain lõpuks tööle. Tegelikult on tänane päev ideaalne reklaam dockerile, sest ma ei taha ette kujutadagi, et igaüks, kes seda värskes seadmes käivitada soovib peab alla laadima ja installeerima PHP, Symfony, Composeri ja MariaDB... Node on nagu väga mugav nende kõrval. Ja siis veel kogu see andmebaasi loomine ja migratsioonid ja seedimine... täielik ahastus. Docker on kõrgemate jõudude õnnistus.
+
+Kui Meelisele ette näitasime, siis avastasime, et mitmed asjad, mis me arvasime, et töötavad, tegelikult ei töödanud. Jälle korras. Seisan seal ja demon ja seletan ja siis "oih, ei töötagi". Fantastiline. Aina paremaks läheb. 
+
+Ühesõnaga kokkuvõttes täielikult haige päev. Mul oli vanaemal täna operatsioon ka, aga mul pole õrna aimugi kuidas tal see läks, sest ma olen terve päev üritanud MariaDB-sse mingeid k*radi doctrine'i migratsioone teha.
+
+## Kokkuvõttev refleksioon
+Kogu suvepraktika vältel oli minu jaoks kõige olulisem "sündmus" või paremini saavutus see, kui me saime kasutajaliidese redigeerimisel nuppude eksemplarid korrektselt andmebaasi salvestama. See oli pika puuga kõige suurem koostöö moment, kus Armini ja Martini poolt loodud backendi osa ning minu ja Vaiko poolt loodud frontendi osa said omavahel suhtluse korda (loe: suutsid teineteisele saadetavaid JSON-eid korrektselt parsida). See oli justkui viimane tükk, et saaks UI redigeerimise viimaks algeliselt käima ning selle raames tundsin, et me kasutasime Reacti võimalusi väga hästi ära ning sain ka aru, mis PHP-s toimus. See oli suurim õnnestumine minu silmis. 
+
+Kolm mõtet:
+
+1)Väga tihti läheb uute asjade tegemisega/tarkvarale uue funktsionaalsuse loomisega kauem kui alguses oodata võib. See ilmnes meil peaaegu igal puhul, kus midagi lisama hakkasime. Võiks öelda, et kõigil juhtudel VÄLJA ARVATUD vaadete kopeerimise lisamine, kus langes kõik varem tehtud nii hästi kokku, et oli ainult vormistamise asi.
+
+2)Kaks pead on ikka kaks pead. Rakendasime kogu praktika vältel Vaikoga kahekesi paarisprogrammeerimise "võtet", millest saime teada Codeborne'i külastusel. Miks ma ei taha öelda, et kaks pead on alati parem kui üks on sellepärast, et vaatamata suurtele eelistele (nagu nt. pidev ülevaatus ning võimalus pidevalt teineteise mõtteid kaaslasega arutada ja koos lahendus välja mõelda (Mõtlete kahekesi rohkemate nurkade alt kui üksi mõtleks)), on selle praktiseerimisel ka negatiivseid pooli. Nt. osad asjad on niivõrd lihtsad, et kui me kumbki eraldi teeks, saaks me kaks korda kiiremini tehtud ja kui pidevalt kellegagi koos tööd teha, siis väsid võib-olla kiiremini ära. Ma arvan, et antud juhul oli ta aga kõvasti positiivsema tulemusega, sest me saime koos asju tegema õppida ja uute vahenditega tutvuda. Samuti kogu asja kontseptsioon arenes tegemise käigus seega oli hea pidevalt samal lainel olla ja arutada töö käigus.
+
+3)Oluline on konkreetselt kokku leppida backendi ja frontendi vaheline suhtlus ehk API otspunktid ja väljundid. Kui me oleme frontendis ehitanud üles suure loogika toetudes mingile kindlale API vastuse kujule, aga backend on vastupidi ehitanud üles mingi suure loogikam mis teeb väljundit mingile teisele kujule, peab hakkama tagantjärele asju omavahel vastavusse viima ja märkimisväärselt lihtsam oleks kui see oodatav väljundi kuju oleks eelnevalt läbi räägitud.
+
+Bonus/4) Ületunnid ei vii alati tulemuseni, vahepeal peab ikka puhkama ka.

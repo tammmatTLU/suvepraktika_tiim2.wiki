@@ -41,7 +41,7 @@ Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädala
 ## Esmaspäev - 16.06.2025
 Täna saime aru, et reduxState seeditakse andmebaasi nii, et kõikidel on sama id. Selle parandamiseks pidime lihtsalt reduxState objekti loomise tõstma ümber õigesse kohta. Otsustasime, et reduxState-i id-ks saab date.now() funktsiooni tulemus, mis tagastab millisekundid alates 1.jaanuarist 1970. Valmis sai ka iga elemendi kustutamise ja redigeerimise nupp, et määrata igale elemendile tema värv, font, tekstisuurus, lisada teksti ja muuta nupu malli. Lisaks sai ka valmis võimalus sisse lülitada "snap to grid", et saaks nupud paigutada täpsemalt. Tänane põhiarutelu seisnes selles, et tegelikult igasuguste LLM-ide kasutamine arenduses on tore ja uhke küll, kuid kindlasti peab ka ise dokumendatsiooni lugema.
 
-Edasine plaan on valmis saada salvesta nupp ja nupu malli loomise võimalus ning kasutaja sisse ja välja logimine.
+Edasine plaan on valmis saada salvesta nupp ja nupu malli loomise võimalus ning kasutaja sisse/välja logimine.
 
 ## Teisipäev - 17.06.2025
 

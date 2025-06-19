@@ -24,8 +24,14 @@ Kliendiga kohtumisel sai meie uus liige Peter ka Meelisega tuttavaks ning saime 
 Homseks on plaan selline, et viime teineteist hommikul üksteise saavutustega kurssi ning võtame ühiselt kasutusele nüüdseks üles seadistatud Docker'i. Seejärel hakkame siduma backendi ja frontendi, et kasutada juba andmebaasis olevaid testandmeid. Selleks tuleb luua vajalikke funktsionaalsusi pakkuvad API otspunktid ning jätkata frontendis Reacti rakenduse ehitamist ja implementeerida olemasolevatel lehtedel API päringute kasutamine andmetega manipuleerimiseks. Algselt lihtsalt GET päringud rippmenüüde valikute ning seadmete kontroll-elementide genereerimiseks ning hiljem ka tehtud muudatuste salvestamiseks (milleks tuleks omakorda alguses redux kasutusele võtta).
 
 ## Neljapäev, 12.06.2025
-
-
+Kuna eile oli meil ka kliendiga kohtumine, siis täna hommikul tegime korraliku stand-upi, oma 20 minutit läks selle peale, kus rääkisime kõik, mis seni tehtud ja kuidas nüüd kõik koos edasi liikuda.
+Täna hommikul saime me ka aru, et eile valmis tehtud testandmete seedimine oli vigase loogikaga, sest andmebaasi oli loodud topelt id atribuudid. Selle parandamiseks, kustutasime kõik migratsioonid ära ja alustasime andmebaasi loomist otsast peale. Saime valmis ka reduxStore-i, mida alguses testisime lihtsat hard coded väärtustega, sest backendi API otspunktidega oli probleeme. FrontEnd oli valmis API otspunktidelt päringuid tegema, selleks kasutasime kasutasime reacti enda funktsiooni @reduxjs/toolkit moodulist, mis on eraldi loodud API ja reduxStore-i omavahelise suhtluse hõlbsustamiseks. Ennelõunat ja pärast pikka ajutööd tekkis olukord, kus kogu frontEnd-i kaust oli ära kustutatud, mis tekitas väga pingelise olukorra, kus oli kindlasti kõigil kuklas mõte, kas seni tehtud töö on ttõesti kadunud.
+<br/>
+<br/>
+Lõunapausiks olid kõikidel juba ajud täiesti süldid ja peale seda, kui kõigil kõhud täis olid, oli raske tagasi produktiivse kiirusega töö peale naasta.
+<br>
+<br>
+Pealelõunat sai esimesed API otspunktid valmis, kuid andmete saatmisega oli ikka probleem.
 ## Reede, 13.06.2025
 
 ## Esmaspäev - 16.06.2025

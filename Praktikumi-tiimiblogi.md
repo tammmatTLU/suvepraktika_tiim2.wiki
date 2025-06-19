@@ -36,11 +36,15 @@ Edasine plaan on frontEnd ja backEnd API otspunktide abil lõpuks ära ühendada
 ## Reede, 13.06.2025
 Täna saime andmebaasi testanded sellisele kujule, mida frontEndi reduxStore kasutab. Samuti sai alguse kasutajaliidese redigeerimise loomine ja samuti eristasime button ja span elemendid, mida salvestatakse eraldi andmebaasi. Selleks lisasime user tabelisse uue kirje, nimega redux_span. Samuti sai alguse nuppude lisamise funktsionaalsus. Meie andmebaasi tuli veel üks kirje user tabelisse, nimega token. Token-it kasutame autentimise juures, mida kontrollitakse ka lehtede vahel liikumise juures ja toiminguid tehes. Tokeni genereerimiseks sai tehtud ka vajalik fail. 
 
-Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädalaga kaugemale kui tahtsime, kuid enesetunne on ikkagist hea, sest päris külgemööda see nädal kindlasti maha ei jooksnud. Kohati oli tunne, et jäämegi neid parandusi ainult tegema ja iga edasine funktsionaalsus mille loome, ükskõik kui hästi läbimõeldud see on, peame ikkagist parandusi hiljem tegema. Saime kõik midagi uut õppida ja järgmine nädal näitab, kas jäi ka midagi kahe kõrva vahele. Järgmine nädal peame tekitama võimaluse frontEndi ja backEndi omavaheliseks suhtluseks. 
+Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädalaga kaugemale kui tahtsime, kuid enesetunne on ikkagist hea, sest päris külgemööda see nädal kindlasti maha ei jooksnud. Kohati oli tunne, et jäämegi neid parandusi ainult tegema ja iga edasine funktsionaalsus mille loome, ükskõik kui hästi läbimõeldud see on, peame ikkagist parandusi hiljem tegema. Saime kõik midagi uut õppida ja järgmine nädal näitab, kas jäi ka midagi kahe kõrva vahele. Järgmine nädal peame tekitama võimaluse frontEndi ja backEndi omavaheliseks suhtluseks, kasutajate loomise, autentimise, nuppude loomine ja salvestamine õigel kujul ja algelised test skriptid mis annaksid mingit tagasisidet kui nupulevajutus on tehtud. 
 
 ## Esmaspäev - 16.06.2025
+Täna saime aru, et reduxState seeditakse andmebaasi nii, et kõikidel on sama id. Selle parandamiseks pidime lihtsalt reduxState objekti loomise tõstma ümber õigesse kohta. Otsustasime, et reduxState-i id-ks saab date.now() funktsiooni tulemus, mis tagastab millisekundid alates 1.jaanuarist 1970. Valmis sai ka iga elemendi kustutamise ja redigeerimise nupp, et määrata igale elemendile tema värv, font, tekstisuurus, lisada teksti ja muuta nupu malli. Lisaks sai ka valmis võimalus sisse lülitada "snap to grid", et saaks nupud paigutada täpsemalt. Tänane põhiarutelu seisnes selles, et tegelikult igasuguste LLM-ide kasutamine arenduses on tore ja uhke küll, kuid kindlasti peab ka ise dokumendatsiooni lugema.
+
+Edasine plaan on valmis saada salvesta nupp ja nupu malli loomise võimalus ning kasutaja sisse ja välja logimine.
 
 ## Teisipäev - 17.06.2025
+
 
 ## Kolmapäev - 18.06.2025
 

@@ -61,5 +61,13 @@ Nuppude salvestamisel tekkis põhiline probleem alles lõpus. Funktsioon ei olnu
 Tänane läks natukene pikale, sest ei olnud üldse tahtmist enne lõpetada, kui midagi funktsionaalset valmis on. Suur eesmärk sai täidetud ja nuppe on võimalik salvestada ja pärast kuvada. Selle puu langetamine andis viimase lükke, et leida endas see motivatsioon veel kaks päeva vastu pidada ja anda endast kõik, et jõuaksime kõik reedel võiduka lõpuni.
 
 ## Kolmapäev - 18.06.2025
+Täna saime suurepärasest staadiumist juba alustada, sest eilne päev oli korralikult lõpuni viidud. Päeva jooksul olid väikesed bug-ide parandused. Suurem viga või väljajätmine oli üks seedimise fail, mis tegeles nuppude andmebaasi salvestamisega. Kahjuks antud töö oli ebavajalik, kindlasti pole ka tore, et antud seedimise failide peale ja korrastamise peale läks omajagu aega, mis justkui on raisatud aeg. Kindlasti ei aidanud ka see, et täna olime reaalse põhjuseta jälle vähemuses. Antud nõme olukord, kus paar päeva juba on puudunud üks ja sama isik, ei aita sugugi meeskonna moraalile kaasa.
+
+Samuti andmebaasi salvestatud reduxState parandamine, kus nupu id oli automaatselt genereeritu kuid me kasutame nupu id-ks date.now() funktsiooni. Pidime ka paranduse andmebaasi sisse viima, kus ei olnud võimalik nupule nii suurt id-d panna, kuid see oli kiire korrastamine.
+
+Õhtul saabus ka teade, et oleme järgmisel päeval neljakesti, sest meie vapper abijõud, kes meile allutati, kahjuks ei saa meiega järgmine päev liituda.
 
 ## Neljapäev - 19.06.2025
+Kohale on ootamatult jõudnud projekti arenudsprotsessi viimane päev, kus enda koodi korrastada.
+
+Hommikuse "kohaloleku kontrolli" käigus selgus, et veedame vähemalt hommikupooliku 3kesti.

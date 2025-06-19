@@ -76,6 +76,12 @@ Täne päev läks puhtalt selle peale, et saaksime enda rakenduse tööle ilma d
 Kui saime sellega ühele poole, kell oli selleks ajaks 16:59, jooksime kiiresti meie kliendiga kohtuma, et ka talle tutvustada meie vinget rakendust. Muidugi siis, kui kliendile hakkasime ette näitama, nii mõnigi asi ei toiminud. Saime kliendilt rahustust, et igasuguste projektidega ongi nii, et ette planeeritud aeg on vaja korrutada 3x, omad järeldused teha ja see uuesti korrutada 2x. See on reaalsus kui kaua aega võib võtta. Hetke seisuga kaotasime korralikult arendamisest aega probleemide likvideerimiseks.
 
 
+##Interaktsiooni disain dokument:
+[Interaktsiooni disain](https://github.com/tammmatTLU/suvepraktika_tiim2/blob/main/infoSys_IxD/Auditooriumite%20seadmete%20juhtimise_lülitamise%20lahendus%20.pdf)
+
+##Infosüsteemide dokument:
+[Infosüsteemid](https://github.com/tammmatTLU/suvepraktika_tiim2/blob/main/infoSys_IxD/Lõppdokument.pdf)
+
 ## Kokkuvõttev analüüs
 
 Tiimina ütleksime, et meil läks vaatamata viimase päeva läbikukkumistele päris okeilt. Suuresti võib selle edu eest tänada Peterit, kes aitas meil palli veerema saada. Tiimi siseselt koostöös probleeme ei tekkinud ning keegi tülli ei läinud. Muidugi oli möödarääkimisi, kuid need said koostöö abil lahendatud. Kogu projekti vältel tegid Mattias ja Vaiko frontendi ning Martin ja Armin backendi. Peter tegi enamasti projekti ülesseadmist ning autentimisega seotud osi fullstack. Kliendiga suhtlemine praktika ajal ei olnud kõige hullem. Kokku kohtusime kaks korda - esimene kord esimesel nädalal, kus saime asju arutada ning juba valminud asju näidata ning teine kord 19. juuni õhtul kell 16:09, kus näitasime talle, mille me valmis saime. Kliendi tagasiside oli suunav ja vastuvõetav ning selle osas etteheiteid pole. Võrreldes ülejäänud semestriga oli Meelis kordades aktiivsem vastaja. Järgmisel korral prooviksime vältida ülesseadmisele minevat ajakulu ja eelistaksime kasutada Symfony asemel kas vanilla PHP-d või mingit muud alternatiivset raamistikku, sest Symfony eripäradest tekkis meil suurim osa mõttetust ajakulust.

@@ -72,5 +72,34 @@ Kohale on ootamatult jõudnud projekti arenudsprotsessi viimane päev, kus enda 
 
 Hommikuse "kohaloleku kontrolli" käigus selgus, et veedame vähemalt hommikupooliku 3kesti.
 
-Täne päev läks puhtalt selle peale, et saaksime enda rakenduse tööle ilma dockerita. Nii mõnelgi meist tuli paar halli juuksekarva juurde selle ülesseadmisel ja käima panemisel, et saaksime ilusa read.me faili teha, kus on kirjas korralik juhend, et igaüks saaks enda masinas seda käivitada.
+Täne päev läks puhtalt selle peale, et saaksime enda rakenduse tööle ilma dockerita. Nii mõnelgi meist tuli paar halli juuksekarva juurde selle ülesseadmisel ja käima panemisel, et saaksime ilusa readme.md faili teha, kus on kirjas korralik juhend, et igaüks saaks enda masinas seda käivitada.
 Kui saime sellega ühele poole, kell oli selleks ajaks 16:59, jooksime kiiresti meie kliendiga kohtuma, et ka talle tutvustada meie vinget rakendust. Muidugi siis, kui kliendile hakkasime ette näitama, nii mõnigi asi ei toiminud. Saime kliendilt rahustust, et igasuguste projektidega ongi nii, et ette planeeritud aeg on vaja korrutada 3x, omad järeldused teha ja see uuesti korrutada 2x. See on reaalsus kui kaua aega võib võtta. Hetke seisuga kaotasime korralikult arendamisest aega probleemide likvideerimiseks.
+
+
+## Kokkuvõttev analüüs
+
+Tiimina ütleksime, et meil läks vaatamata viimase päeva läbikukkumistele päris okeilt. Suuresti võib selle edu eest tänada Peterit, kes aitas meil palli veerema saada. Tiimi siseselt koostöös probleeme ei tekkinud ning keegi tülli ei läinud. Muidugi oli möödarääkimisi, kuid need said koostöö abil lahendatud. Kogu projekti vältel tegid Mattias ja Vaiko frontendi ning Martin ja Armin backendi. Peter tegi enamasti projekti ülesseadmist ning autentimisega seotud osi fullstack. Kliendiga suhtlemine praktika ajal ei olnud kõige hullem. Kokku kohtusime kaks korda - esimene kord esimesel nädalal, kus saime asju arutada ning juba valminud asju näidata ning teine kord 19. juuni õhtul kell 16:09, kus näitasime talle, mille me valmis saime. Kliendi tagasiside oli suunav ja vastuvõetav ning selle osas etteheiteid pole. Võrreldes ülejäänud semestriga oli Meelis kordades aktiivsem vastaja. Järgmisel korral prooviksime vältida ülesseadmisele minevat ajakulu ja eelistaksime kasutada Symfony asemel kas vanilla PHP-d või mingit muud alternatiivset raamistikku, sest Symfony eripäradest tekkis meil suurim osa mõttetust ajakulust.
+
+Kolm peamist läbilööki:
+1)React'i erinevate moodulite kasutamine efektiivselt. Ei pidanud moodulite võimaldatud asju nagu nt. undo nupp tegema manuaalselt.
+2)Blogi - Pidasime nii kogu semestri, kui ka praktika vältel korralikult blogisid ning õppisime palju.
+3) Hästi läks see, et kõik olid usinad tegijad, eranditega, kuid siiski. Suhtlus omavahel oli hea ja töödejaotus tuli hästi välja. Väga hea oli see, et hoidsime lõpuni kokku ning ei läinud tülli. 
+
+Kolm peamist läbikukkumist:
+1)Dockeri ülesseadmine võttis 4 päeva. Täpsemalt võite lugeda meie individuaalsetest blogidest ja tiimiblogist.
+2)Projekti viimasel päeval lokaalselt püsti panemine ja juhiste tegemine oli 100% kõige raskem osa kogu projekti arendusest ja me soovime seda mitte kunagi uuesti teha.
+3)Asi jäi vägagi poolikuks. Saime valmis vaid seadmete juhtimise lehtede renderdamise, kasutajaliidese redigeerimise (põhimõtteliselt täielikult), uute lehtede loomise ja autentimise.
+
+Soovitused:
+Vahetage eriala.
+Mõelge kogu projekt otsast lõpuni läbi enne tegema hakkamist (just tehnilisest poolest). Küsige selles osas kelleltki targemalt abi, las seletab teile, sest me kõik teame, et te oskate ainult javascripti ja cssi. (Me ka)
+Mõelge välja milliseid raamistikke ja keeli te peate kasutama, võtke lisakursuseid või õppige iseseisvalt, sest suure tõenäosusega teile ei õpetata neid semestri jooksul.
+
+Tiimi panused:
+Kert-Jan: 0%
+Armin: 20%
+Mattias: 20%
+Martin: 17,5%
+Vaiko: 20%
+Peter: 22,5%
+

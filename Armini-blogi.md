@@ -31,7 +31,7 @@ Ja üldse selleks et ma saaksin hakata andmebaasi uuesti üles seadma, pidin min
 Lisaks sain päeva lõpuks rohkem aru kuidas API otspunkte hakata tegema, alguses näitas tühjasid bracketeid, selgus, et pean array_map kasutama, kui kasutan symfony ORM (ise sql lauset kirjutades seda probleemi pole).
 <br/>
 <br/>
-<strong>Edasine:</strong> NÜÜD siis homme tahaks hakata tegelema dokumentatsiooni ja API otspunktidega, sest siiani on tunne, et olen natukene meie tiimi frontEndi alt vedanud enda plähmerdistega. Põhipingutus on nendel otspunktidel mida saaks ka juba homme kasutada ja läbi proovida. Kindlasti peab ka üle vaatama tabelite vahel olevad seoses ( sest 3 on kohtu seadus :) )
+<strong>Edasine:</strong> NÜÜD siis homme tahaks hakata tegelema API dokumentatsiooni ja otspunktidega, sest siiani on tunne, et olen natukene meie tiimi frontEndi alt vedanud enda plähmerdistega. Põhipingutus on nendel otspunktidel mida saaks ka juba homme kasutada ja läbi proovida. Kindlasti peab ka üle vaatama tabelite vahel olevad seoses ( sest 3 on kohtu seadus :) )
 <br/>
 <br/>
 <strong>Õhtu:</strong> Kuna veits jäi kripeldama, et ei ole jõudnud meie forontEndile veel mingeid korralikke otspunkte luua, siis täna õhta ma vaatasin juba meie andmebaasile ja olemasolevatele otspunktidele kriitiliselt peale ( muidugi veits väsinud peaga, aga ikkagist selgema pilguga kui peale 4 tundi debuggimist ). Tegin juurde otspunktid seadmete leidmiseks ja ühes kindlas ruumis olevate seadmete leidmiseks, et homme saaks alustada nagu hüppelaualt :)

@@ -71,6 +71,6 @@ Siiani minu arust üks produktiivsemaid päevi minu poolt, sest ei olnud eelmist
 <br/>
 Siiani olen üritanud peale päevast arendust kodus arvutis mitte olla, rohkem värskes õhus olla ja arvuti võtan kätte ainult blogi kirjutamiseks. Seni tundub, et see on päris tõhus olnud. Päeval tundub palju rohkem aega olevat, rohkem saab tehtud ja otseselt järgmise päeva arendust ei sega, kui ikka eelmine õhtu natukene mõtled selle peale. Tänu sellele olen iga päev läinud värske peaga kooli ja arendusse sukeldunud.
 
-## Neljapäev - 19.06.2025
+## Neljapäev ja reflekteeriv kokkuvõte - 19.06.2025
 
-## Reede ja reflekteeriv kokkuvõte - 20.06.2025
+<strong>Tänane ja reflektsioon:</strong> Eks tänane päev läks ootamatult kiirelt. Sain aru, et olen need 2 nädalat omajagu backEnd probleemidega tegelenud ja ütlen ausalt tagasi vaadates ei suuda enda arust välja tuua midagi väga märkimisväärset mis oleksin korda saatnud. Eks ma pean ka sellest meeskonnaga rääkima. Võimalik, et olen olukorras, kus ainult mulle endale on jäänud selline kasutu tunne, sest 60% oma arendamise ajast lahendasin enda poolt tekitatud probleeme. Tänu sellele ei ole minu jaoks projekti lõpus kõige saavutusrikkam tunne. Kuid olen positiivne, ning proovin õppida kõikidest nendest kogemustest ja siit saab ainult paremini edasi minna.<br/> Olen enda meeskonnaüle uhke, et vedasime kaks nädalat ennast siia kohale ja saime enam-vähem töötava rakenduse valmis. 

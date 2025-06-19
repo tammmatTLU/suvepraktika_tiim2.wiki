@@ -79,5 +79,6 @@ Kindlasti õppisin selle aine jooksul git-i väga asjalikult kasutama. Enne tund
 <br/>
 Muidugi tänases kohtumisel kliendiga jõudis kohale, et need scriptid mis ma tegin, ongi nüüd puhtalt demomise jaoks ja nende alla aja panemine oli kerge viga. Reaalsuses kogu see command mida käivitatakse, saaks lihstalt exec() käsuga käivitada.
 <br/>
+Loodan et mu blogi liiga segane ei olnud :smile:
 <br/>
 <strong>Soovitused:</strong> Plaan on vaja hästi läbimõelda. Kasuks ei tule liigne muretsemine. 

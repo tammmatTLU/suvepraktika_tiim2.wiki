@@ -40,6 +40,7 @@ Edasine plaan on frontEnd ja backEnd API otspunktide abil lõpuks ära ühendada
 Täna saime andmebaasi testanded sellisele kujule, mida frontEndi reduxStore kasutab. Samuti sai alguse kasutajaliidese redigeerimise loomine ja samuti eristasime button ja span elemendid, mida salvestatakse eraldi andmebaasi. Selleks lisasime user tabelisse uue kirje, nimega redux_span. Samuti sai alguse nuppude lisamise funktsionaalsus. Meie andmebaasi tuli veel üks kirje user tabelisse, nimega token. Token-it kasutame autentimise juures, mida kontrollitakse ka lehtede vahel liikumise juures ja toiminguid tehes. Tokeni genereerimiseks sai tehtud ka vajalik fail. 
 
 Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädalaga kaugemale kui tahtsime, kuid enesetunne on ikkagist hea, sest päris külgemööda see nädal kindlasti maha ei jooksnud. Kohati oli tunne, et jäämegi neid parandusi ainult tegema ja iga edasine funktsionaalsus mille loome, ükskõik kui hästi läbimõeldud see on, peame ikkagist parandusi hiljem tegema. Saime kõik midagi uut õppida ja järgmine nädal näitab, kas jäi ka midagi kahe kõrva vahele. Järgmine nädal peame tekitama võimaluse frontEndi ja backEndi omavaheliseks suhtluseks, kasutajate loomise, autentimise, nuppude loomine ja salvestamine õigel kujul ja algelised test skriptid mis annaksid mingit tagasisidet kui nupulevajutus on tehtud.
+
 Tänaseks oli meeskonna motivatsioon arusaadavalt väiksem kui esmaspäeval, sest sai vähem tehtud kui lootsime ja väga palju läks aega tekkinud probleemide likvideerimise peale. Kuid täna on plaanis ka reedene sotsialiseerumine meeskonnaga, et järgmisel nädalal sujuks arendamine paremini.
 
 ## Esmaspäev - 16.06.2025
@@ -52,7 +53,8 @@ Edasine plaan on valmis saada salvesta nupp ja nupu malli loomise võimalus ning
 ## Teisipäev - 17.06.2025
 Eile tehtud serialize täna ei töötanud, ning sellest tulenevalt tekkisid probleemid backEndi ja frontEndi omavahelisel suhtlusel. Tänane suur tükk oli ära teha nupu salvestamise funktsioon backendis, et oleks võimalik nupu reduxState salvestada ja see ka pärast sealt õigel kujul kätte saada. Hommikupoolik läks puhtalt bug-ide parandamise peale ning pidasime ka maha korraliku arutelu, kuidas see nupu reduxStore ikkagist andmebaasi võiks salvestada ja milline loogika seal taga võiks olla.
 Peale korralikku kõhutäit asusidki Armin ja Martin selle kallale ning Mattias ja Vaiko asusid nuppude salvestamist ja andmebaasist kättesaamist frontEndis tegema.
-Tänane läks natukene pikale
+Tänane läks natukene pikale, sest ei olnud üldse tahtmist enne lõpetada, kui midagi funktsionaalset valmis on. Suur eesmärk sai täidetud ja nuppe on võimalik salvestada ja pärast kuvada. Selle puu langetamine andis viimase lükke, et leida endas see motivatsioon veel kaks päeva vastu pidada ja anda endast kõik, et jõuaksime kõik reedel võiduka lõpuni.
+
 
 ## Kolmapäev - 18.06.2025
 

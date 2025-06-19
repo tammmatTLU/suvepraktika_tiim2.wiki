@@ -67,9 +67,9 @@ hiljem saime aru et midagi laks katki - mattias tahtis kohe "undo"-da meie merge
 
 parandasime ara ka navigeerimise - kui uus konto luua, viskab tagasi sisselogimisse - see tähendab seda, et admin peab enda kontoga uuesti sisse logima ja hakkama vaadet tegema. Tegime nii, et kui uus konto luua, saab admin kohe sellele vaadet luua.
 
-15:33 update - tegelesime Mattiasega mõlemad oma arvutites. üritasime saada projekti tööle dockerita. mingi 3-4 tundi läks, et tööle saada. Kõik oli vaja alla laadida jne. väga suured probleemid erinevate asjadega (andmebaas ei töödanud, localhosti jne oli vigane). Lõpuks sain tööle pärast AI-ga mitut konsulteerimist. Mul jäi lihtsalt frontend kausta .env fail lisamata. Sellepärast ei toiminud mitte midagi. Mina ainsana sain projekti käima - keegi teine ei ole hakkama saanud siiani.
+15:33 update - tegelesime Mattiasega mõlemad oma arvutites. üritasime saada projekti tööle Dockerita. Mingi 3-4 tundi läks, et tööle saada. Kõik oli vaja alla laadida, andmebaas püsti panna jne. Väga suured probleemid erinevate asjadega (andmebaas ei töödanud, localhost oli vigane jne). Lõpuks sain tööle pärast AI-ga pikalt konsulteerimist. Lõpuks jäi mul lihtsalt frontend kausta .env fail lisamata - sellepärast ei toiminud mitte midagi. Mina ainsana sain projekti käima - keegi teine ei ole hakkama saanud siiani.
 
-15:59 sai Mattias ka lokaalselt projekti püsti. Kohe peale seda läksime kliendiga kohtuma.
+15:59 sai Mattias ka lokaalselt projekti püsti. Kohe peale seda läksime kliendiga kohtuma. Seal näitasime oma senini tehtud töö ning muljetasime. Tuli välja, et lahendus mida alguses pakkusin Mattiasele oli tegelikult õige ja klient sooviski nii - reaalsuses tegime adminile töö veidi raskemaks (klient soovis lihtsalt "käsurida", aga meie tegime nii, et käsud on vaja ise eraldi teha ja lisada Scripts kausta). Aega jäi puudu ja tegelikult on kurb meel, et homme peame poolikut projekti esitlema.
 
 
 ## Reflekteeriv kokkuvõte - 20.06.2025

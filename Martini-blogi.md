@@ -36,6 +36,6 @@ Minu jaoks kõige olulisem "sündmus"/õppetund kogu suvepraktika vältel oli me
 
 Samuti taipasin, et väga suuri eesmärke (nagu antud olukorras oleks projekti lõppprodukti valmis saamine) ei tasu endale (meeskonnaliikmena/meeskonnana) seada, kuna pidevalt lakkasid eelmisel päeval valmis saadud asjad uuel päeval töötamast ja kõikide isegi väiksemate vigade parandamine võttis palju rohkem aega ära kui oli arvata.
 
-Suvepraktika näitas mulle, et hea ja tõhusalt organiseeritud meeskond vajab iga liikme täielikku kaasatust. See kogemus andis mulle tugeva aluse järgmisteks projektideks, kus proovin ennast kindlasti meeskonnaliikmena parandada ja olla suuresti rohkem kasulik :l .
+Suvepraktika näitas mulle, et hea ja tõhusalt organiseeritud meeskond vajab iga liikme täielikku kaasatust. See kogemus andis mulle tugeva aluse järgmisteks projektideks, kus proovin ennast kindlasti meeskonnaliikmena parandada ja olla suuresti rohkem kasulik :/ .
 
 ## Reede - 20.06.2025

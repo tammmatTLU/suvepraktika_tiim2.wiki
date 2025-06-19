@@ -57,4 +57,27 @@ Homme üritame ära teha nuppude grupeerimise (et saaks nt kõik klassiruumis ol
 
 ## Neljapäev - 19.06.2025
 
-## Reede ja reflekteeriv kokkuvõte - 20.06.2025
+Võtsime ette bug fixid -
+lisasime sisselogimise routingu - tuvastab ara kas kasutaja on admin v mitte, 
+parandasime tagasi nupu kuvamise ruumi vaadetel (kuvab ainult admin vaates)
+parandasime tagasi nupu cssi.
+tekkis vahepeal merge conflict, kuna peter ei saanud tana tulla, siis ta tegi asju kodust. 
+samal ajal kui me valmis saime oli ta maini mergenud ning tekkis konflikt, me ei süvenenud kohe ning parandasime kahku ara.
+hiljem saime aru et midagi laks katki - mattias tahtis kohe "undo"-da meie merge-i, ma hakkasin vaatama mis täpsemalt mergei lahendamisega kaasa ei tulnud. otsisin eelnevatest commitidest üles ning parandasin ära.
+
+parandasime ara ka navigeerimise - kui uus konto luua, viskab tagasi sisselogimisse - see tähendab seda, et admin peab enda kontoga uuesti sisse logima ja hakkama vaadet tegema. Tegime nii, et kui uus konto luua, saab admin kohe sellele vaadet luua.
+
+15:33 update - tegelesime Mattiasega mõlemad oma arvutites. üritasime saada projekti tööle dockerita. mingi 3-4 tundi läks, et tööle saada. Kõik oli vaja alla laadida jne. väga suured probleemid erinevate asjadega (andmebaas ei töödanud, localhosti jne oli vigane). Lõpuks sain tööle pärast AI-ga mitut konsulteerimist. Mul jäi lihtsalt frontend kausta .env fail lisamata. Sellepärast ei toiminud mitte midagi. Mina ainsana sain projekti käima - keegi teine ei ole hakkama saanud siiani.
+
+15:59 sai Mattias ka lokaalselt projekti püsti. Kohe peale seda läksime kliendiga kohtuma.
+
+
+## Reflekteeriv kokkuvõte - 20.06.2025
+
+Kõige olulisem sündmus tiimi jaoks oli ilmselt see, kui buttonInstance salvestamine hakkas tööle. Minu jaoks oli kõige olulisem "sündmus" see, et pidime hakkama saama sisuliselt neljakesi. Üks tiimikaaslastest kadus täielikult ära, teine tiimikaaslane hilines peaaegu iga päev ning puudus suht tihti (ühel päeval me reaalselt kartsime, et temaga juhtus midagi kuna ta ei olnud kella kolmeks meile vastanud - ta ärkas alles 15:30 paiku). Nüüd neljapäeval (kõige olulisem päev) puudus ka meie "laenutatud" liige. Diskrediteerimata mu tublisi tiimikaaslasi, sain olulise õppetunni, et reaalsuses saad sada protsenti kindel olla ainult enda peale. Nende kahe nädala jooksul pidi meeletult palju juurde õppima - sellisest vaatevinklist sain tükk maad targemaks ja tehnilist taipu kõvasti juurde. 
+
+Peale uute keelte, raamistike, giti, dockeri ja muude tarkvarade, õppisin et asi tuleb korralikult läbi mõelda. Selline tunne on, nagu kogu töö mida me semestri vältel tegime, oli "pseudotöö". Pidime nii palju mõttetut tööd juurde tegema, et kursused läbida. Tehniliselt poolelt polnud meil palju teadmisi ja kõik polnud otsast lõpuni läbi mõeldud.
+
+Õppisin, et ei tasu väga suuri ootusi sättida. See on garanteeritud, et midagi läheb katki ning sööb meeletult aega. Tihtipeale on need mingisugused lollid vead (ala, fetchid valesid andmeid, kontrollisid valede elementidega jne). Tööd tuleb teha rahulikult. Selliste vigade puhul tuleb jääda rahulikuks ja kõik uuesti üle vaadata (kui asjad korda ei saanud, siis muutusime tihtipeale üsna emotsionaalseks ning ei suutnud selge peaga mõelda).
+
+Lisaks saime normaalselt selgeks ühiselt ühe arvuti taga tegutsemise ja sellega koos ka konstantse suhtluse. Pidevalt pidime selgitama mida me teeme ja mida kood teeb. Peab suhtlema kui tahad ise "juhtida". Meeletult hea oli mõtteid ja lahendusi omavahel arutada. Suured tänud Marek Kusminile :D 

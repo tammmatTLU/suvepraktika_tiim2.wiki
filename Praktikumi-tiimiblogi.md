@@ -19,12 +19,14 @@ Täna saime ka paika pandud kliendiga kohtumise järgmiseks päevaks, et tutvust
 
 Koodi kirjutamine jätkub. Backend jätkab oma ülesannetega ning frontend teeb valmis basic struktuuri. Päeva lõpuks loodame, et saame valmis API ning saame ühendada backendi ja frontendi ning reaalseid näidisandmeid kasutada.
 
-### Päeva lõpp
+### Päeva lõpp ###
 Testandmed said andmebaasi seedingut kasutades sisse laetud. Samuti sai vahetatud kasutusel olev DB Postgresql-lt MariaDB-le. Docker sai viimaks üles seatud ning saame selle homsest hommikust kasutusele võtta.
 
 Kliendiga kohtumisel sai meie uus liige Peter ka Meelisega tuttavaks ning saime seal asjad viimaks veidi sügavama tehnilise detailsusega läbi räägitud. Arutasime tagasiside põhimõttelise töö üle, arutasime veelkord kasutajaliidese ja pakutava funktsionaalsuse nõuete üle ning kinnitasime soovitavate raamistike kasutamise võimalikkust. Veel said eraldi räägitud "kasutajate" ehk pultide autenitimine, uute pultide loomine ning olemasolevate seadistuste kopeerimine mõnele teisele puldile. Veel sai räägitud kasutajaandmete vahetamisest (change password fuktsionaalsus) ning sellest, kuidas me plaanime salvestada iga puldi kujunduslikud parameetrid andmebaasi (redigeerimisel salvestatakse jooksvalt React-redux store'i iga elemendi kohta kujunduslike omaduste, nagu nt. positsiooni, suuruse, kirjatüübi ja värvi kohta andmeid ning "Salvesta" nupu vajutamisel saadetakse API-le batchina iga elemendi kohta üks redux'i store'i "state" JSON kujul, mis salvestatakse vastava kirje atribuudina "button_instance" tabelis. Selle loogika kasutamiseks tuleb ilmselt lugeda veel redux'i enda dokumentatsiooni ning mõelda läbi ka nuppude lisamise ja kustutamise võimalused.)
 
 Homseks on plaan selline, et viime teineteist hommikul üksteise saavutustega kurssi ning võtame ühiselt kasutusele nüüdseks üles seadistatud Docker'i. Seejärel hakkame siduma backendi ja frontendi, et kasutada juba andmebaasis olevaid testandmeid. Selleks tuleb luua vajalikke funktsionaalsusi pakkuvad API otspunktid ning jätkata frontendis Reacti rakenduse ehitamist ja implementeerida olemasolevatel lehtedel API päringute kasutamine andmetega manipuleerimiseks. Algselt lihtsalt GET päringud rippmenüüde valikute ning seadmete kontroll-elementide genereerimiseks ning hiljem ka tehtud muudatuste salvestamiseks (milleks tuleks omakorda alguses redux kasutusele võtta).
+
+Kahjuks meid oli täna üks mees vähem, kuid praegu see meid veel ei heiduta. Päeva jooksul hoidsime teda ka kursis mida teeme ja anname homme põhjaliku ülevaate talle.
 
 ## Neljapäev, 12.06.2025
 Kuna eile oli meil ka kliendiga kohtumine, siis täna hommikul tegime korraliku stand-upi, oma 20 minutit läks selle peale, kus rääkisime kõik, mis seni tehtud ja kuidas nüüd kõik koos edasi liikuda.
@@ -41,7 +43,7 @@ Täna saime andmebaasi testanded sellisele kujule, mida frontEndi reduxStore kas
 
 Esimene nädal: Meie ühine arvamus oli, et kahjuks ei jõudnud me selle nädalaga kaugemale kui tahtsime, kuid enesetunne on ikkagist hea, sest päris külgemööda see nädal kindlasti maha ei jooksnud. Kohati oli tunne, et jäämegi neid parandusi ainult tegema ja iga edasine funktsionaalsus mille loome, ükskõik kui hästi läbimõeldud see on, peame ikkagist parandusi hiljem tegema. Saime kõik midagi uut õppida ja järgmine nädal näitab, kas jäi ka midagi kahe kõrva vahele. Järgmine nädal peame tekitama võimaluse frontEndi ja backEndi omavaheliseks suhtluseks, kasutajate loomise, autentimise, nuppude loomine ja salvestamine õigel kujul ja algelised test skriptid mis annaksid mingit tagasisidet kui nupulevajutus on tehtud.
 
-Tänaseks oli meeskonna motivatsioon arusaadavalt väiksem kui esmaspäeval, sest sai vähem tehtud kui lootsime ja väga palju läks aega tekkinud probleemide likvideerimise peale. Kuid täna on plaanis ka reedene sotsialiseerumine meeskonnaga, et järgmisel nädalal sujuks arendamine paremini.
+Tänaseks oli meeskonna motivatsioon arusaadavalt väiksem kui esmaspäeval, sest sai vähem tehtud kui lootsime ja väga palju läks aega tekkinud probleemide likvideerimise peale. Kuid täna on plaanis ka reedene sotsialiseerumine meeskonnaga, et järgmisel nädalal sujuks arendamine paremini. Kahjuks olime täna hommikul taas vähemuses, kuid pärastlõunat saime jätkata täies koosseisus.
 
 ## Esmaspäev - 16.06.2025
 Esimene päev sellel nädala ja nagu oodatud, motivatsioon ja jälle laes ning plaan on teha võimalikult palju ära. BackEndi poistel on motivatsioon natukene madalam kui teistel, sest eelmine nädal ei saanud kõik eesmärgid täidetud ootuspäraselt.

@@ -25,6 +25,6 @@ Eilne serialize funktsioon oli ühe api otspunkti teinud mitte kättesaadavaks, 
 Täna ma jällegi arendustöös ei osalenud, kuna olin isiklikel põhjustel eemal. Viisin ennast õhtul kurssi päeva jooksul tehtud commitidega githubis ja Jira taskide olekuga.
 
 ## Neljapäev - 19.06.2025
-On kätte jõudnud arenduse viimane päev ja täna jõudsin arendusele alles peale lõunapausi, kuna magasin sisse. Täna terve päev oli tuhin peal, kuna kell 16:00 ehk dokumentatsiooni lõpetamise kellaaeg tiksus aina lähemale. Testimiseni ma kahjuks ei jõudnudki - mõtlesin Selenium Robot Framework-iga teha automatiseeritud testimise. 
+On kätte jõudnud arenduse viimane päev ja täna jõudsin arendusele alles peale lõunapausi, kuna magasin sisse. Täna terve päev oli tuhin peal, kuna kell 16:00 ehk dokumentatsiooni lõpetamise kellaaeg tiksus aina lähemale. Testimiseni ma kahjuks ei jõudnudki - mõtlesin Selenium Robot Framework-iga teha automatiseeritud testimise. Enesetunne arenduse viimasel päeval oli mul suhteliselt halb, kuna ei panustanud arendusse sama palju, kui ülejäänud meeskond - arenduselt puudumised ja hilinemised. Tunnen, et vedasin oma arendusmeeskonda oma puuduliku pühendumisega alt.
 
 ## Reede ja reflekteeriv kokkuvõte - 20.06.2025

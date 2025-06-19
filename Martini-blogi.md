@@ -31,6 +31,7 @@ On kätte jõudnud arenduse viimane päev ja täna jõudsin arendusele alles pea
 ## Reflekteeriv kokkuvõte - 19.06.2025
 
 Minu jaoks kõige olulisem "sündmus"/õppetund kogu suvepraktika vältel oli meeskonnatöö ja pühendumise tähtsus. Meeskonnaliikmena oleks mul võinud olla rohkem austust ülejäänud tiimi vastu, kuid kahjuks taipan ma seda alles nüüd arenduse lõpupäevadel. Austuse all pean ma silmas meeskonnatöö aspekte nagu suhtlemine, panuse kvaliteet ja rohkem tiimi jaoks olemas olemine.
+Kõige õnnelikum sündmus oli justkui see, kui saime frontendis puldi vaate redigeerimise lehe vastava backendi osa lõplikult tööle, nii et puldi vaadetesse sai nuppe lisada, neid kustutada, neid muuta ja vaateid kopeerida sellisel viisil, et salvestatud muudatused jõuavad backendi kaudu andmebaasi.
 
 Õppisin Dockeri, PHP-s backendi kirjutamise ja Symfony frameworki kohta. Kõike, mida tegin projekti raames, pidin ka samaaegselt õppima, kuna puutusin nende asjadega kokku põhimõtteliselt esmakordselt. Üks asi millega olin varem tutvunud oli backendi struktuur, kuna OOP kursusel läbitud Java-ga kirjutatud backendi struktuur sarnanes sellega. Tuleviku projektides peaks ka frontendi meeskonnaliikmetega rohkem suhtlema, kuna meie arenduse vältel jõudis frontend nii palju ette, et me oleks võinud nende soovitud kujul andmete saatmise ja vastuvõtmise teha kohe API otspunktide loomise alguses, kuid kuna ei suhelnud selle koha pealt, siis pidime hiljem ümber tegema.
 
